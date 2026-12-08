@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anim-studio/timeline",
+  "title": "Word timing for one language's voice track",
+  "type": "object",
+  "required": ["videoId", "lang", "audio", "fps", "duration", "words", "lines", "anchors"],
+  "properties": {
+    "videoId": { "type": "string" },
+    "lang": { "enum": ["en", "hi"] },
+    "audio": { "type": "string", "description": "Path relative to the project folder" },
+    "fps": { "type": "integer", "const": 30 },
+    "duration": { "type": "number", "description": "Seconds, measured from the audio file" },
+    "voiceStart": { "type": "number", "description": "Seconds of lead-in before the first word" },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["w", "s", "e", "line", "i"],
+        "properties": {
+          "w": { "type": "string", "description": "Script word (from `say`)" },
+          "heard": { "type": "string", "description": "What Whisper heard, if different" },
+          "s": { "type": "number" },
+          "e": { "type": "number" },
+          "line": { "type": "string" },
+          "i": { "type": "integer", "description": "Word index inside the line, from 0" },
+          "interpolated": { "type": "boolean" }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "s", "e"],
+        "properties": { "id": { "type": "string" }, "s": { "type": "number" }, "e": { "type": "number" } }
+      }
+    },
+    "anchors": {
+      "type": "object",
+      "description": "Resolved anchors: \"L3:reveal\" -> start time in seconds",
+      "additionalProperties": { "type": "number" }
+    },
+    "report": {
+      "type": "object",
+      "properties": {
+        "matchRate": { "type": "number" },
+        "flagged": { "type": "array", "items": { "type": "string" } },
+        "model": { "type": "string" }
+      }
+    }
+  }
+}

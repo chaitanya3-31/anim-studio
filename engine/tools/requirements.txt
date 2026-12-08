@@ -1,0 +1,14 @@
+# Python 3.12 on Apple Silicon. Pin versions after the first working install on the Mac.
+mlx-whisper          # word timestamps (multilingual; large-v3-turbo)
+kokoro-onnx          # free local English TTS
+soundfile
+numpy
+scipy
+librosa              # pitch and pause analysis for the voice gate
+pyloudnorm           # loudness checks
+opencv-python        # motion gate, contact sheets
+Pillow
+regex                # Unicode-aware word matching (\p{L}\p{M})
+jsonschema           # validate projects against schemas/
+# Optional, install when a channel needs it:
+# parler-tts         # Indic Parler-TTS (from the AI4Bharat/Hugging Face instructions)

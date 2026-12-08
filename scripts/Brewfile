@@ -1,0 +1,5 @@
+brew "git"
+brew "gh"
+brew "node"
+brew "uv"
+brew "ffmpeg"

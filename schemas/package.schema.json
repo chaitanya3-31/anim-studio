@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anim-studio/package",
+  "title": "Upload package",
+  "type": "object",
+  "required": ["videoId", "files", "byLang"],
+  "properties": {
+    "videoId": { "type": "string" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "aspect", "lang"],
+        "properties": {
+          "path": { "type": "string" },
+          "aspect": { "enum": ["9:16", "16:9"] },
+          "lang": { "enum": ["en", "hi"] },
+          "seconds": { "type": "number" }
+        }
+      }
+    },
+    "byLang": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["titles", "description"],
+        "properties": {
+          "titles": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 3 },
+          "description": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "chapters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": { "t": { "type": "string" }, "title": { "type": "string" } }
+            }
+          },
+          "captionsFile": { "type": "string" }
+        }
+      }
+    },
+    "thumbnail": {
+      "type": "object",
+      "properties": {
+        "idea": { "type": "string" },
+        "text": { "type": "string", "description": "3 words or fewer" },
+        "image": { "type": "string" }
+      }
+    },
+    "credits": { "type": "array", "items": { "type": "string" } },
+    "disclosures": { "type": "array", "items": { "type": "string" } },
+    "approved": {
+      "type": "object",
+      "properties": { "by": { "type": "string" }, "date": { "type": "string" } }
+    }
+  }
+}

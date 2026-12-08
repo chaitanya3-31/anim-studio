@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anim-studio/brief",
+  "title": "Video brief",
+  "type": "object",
+  "required": ["id", "channel", "format", "style", "topic", "languages", "aspects"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+$" },
+    "channel": { "type": "string" },
+    "format": { "type": "string" },
+    "style": { "type": "string" },
+    "topic": { "type": "string" },
+    "languages": { "type": "array", "items": { "enum": ["en", "hi"] }, "minItems": 1 },
+    "leadLanguage": { "enum": ["en", "hi"] },
+    "aspects": { "type": "array", "items": { "enum": ["9:16", "16:9"] }, "minItems": 1 },
+    "targetSeconds": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+    "voice": {
+      "type": "object",
+      "properties": {
+        "source": { "enum": ["own", "kokoro", "indic-parler", "sarvam", "elevenlabs"] },
+        "voiceId": { "type": "string" },
+        "paidApproved": { "type": "boolean" }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}

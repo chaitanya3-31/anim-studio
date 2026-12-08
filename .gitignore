@@ -1,0 +1,65 @@
+# --- Media: never in git -------------------------------------------------
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.exr
+*.psd
+*.blend
+*.blend1
+# Allow small images a card or doc really needs
+!docs/img/*.png
+!styles/**/swatch*.png
+
+# Per-video working media
+projects/*/audio/
+projects/*/frames/
+projects/*/out/
+projects/*/stills/
+projects/*/qa/sheets/
+projects/*/assets/
+
+# --- Downloaded assets (fetched by scripts/setup-mac.sh) ----------------
+assets/fonts/
+assets/geo/
+assets/models/
+assets/sfx/
+assets/music/
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.onnx
+*.bin
+*.safetensors
+
+# --- Third-party material we must not redistribute ------------------------
+# Reference frames and transcripts of other channels, Mixkit files.
+**/reference-frames/
+**/transcripts/
+**/mixkit/
+
+# --- Tooling ------------------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+engine/remotion/out/
+.remotion/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.log

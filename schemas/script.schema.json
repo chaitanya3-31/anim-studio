@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anim-studio/script",
+  "title": "Script for one language",
+  "type": "object",
+  "required": ["videoId", "lang", "lines"],
+  "properties": {
+    "videoId": { "type": "string" },
+    "lang": { "enum": ["en", "hi"] },
+    "approved": {
+      "type": "object",
+      "properties": { "by": { "type": "string" }, "date": { "type": "string" } }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "beat", "say", "show"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^L\\d+$", "description": "Shared across languages" },
+          "beat": { "type": "string" },
+          "say": { "type": "string", "description": "Exactly what is spoken; numbers in words" },
+          "show": { "type": "string", "description": "What captions and on-screen text display" },
+          "anchors": {
+            "type": "object",
+            "description": "Anchor name -> the word in `say` it lands on, e.g. {\"reveal\": \"elephants\"} or {\"stamp\": \"1961#2\"}",
+            "additionalProperties": { "type": "string" }
+          },
+          "sources": { "type": "array", "items": { "type": "integer" }, "description": "Row numbers in sources.md" },
+          "estSeconds": { "type": "number" },
+          "speaker": { "type": "string", "description": "Narrator unless a quote" }
+        }
+      }
+    }
+  }
+}

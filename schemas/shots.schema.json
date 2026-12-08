@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anim-studio/shots",
+  "title": "Shot plan keyed to spoken words",
+  "type": "object",
+  "required": ["videoId", "style", "shots"],
+  "$defs": {
+    "anchor": {
+      "type": "string",
+      "description": "\"<line-id>:<anchor-or-word>[#n][+/-frames]\", e.g. \"L3:reveal\", \"L5:1961#2+4\"",
+      "pattern": "^L\\d+:[^\\s#+-]+(#\\d+)?([+-]\\d+)?$"
+    },
+    "event": {
+      "type": "object",
+      "required": ["at", "kind"],
+      "properties": {
+        "at": { "$ref": "#/$defs/anchor" },
+        "until": { "$ref": "#/$defs/anchor" },
+        "kind": { "type": "string", "description": "Style-specific: tag, stamp, marker, pop, counter, label, sfx…" },
+        "props": { "type": "object" }
+      }
+    }
+  },
+  "properties": {
+    "videoId": { "type": "string" },
+    "style": { "type": "string" },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "at"],
+        "properties": {
+          "id": { "type": "string" },
+          "at": { "$ref": "#/$defs/anchor" },
+          "transition": { "enum": ["continuous", "cut", "dissolve", "whip", "wipe", "push"] },
+          "camera": {
+            "type": "object",
+            "description": "Style-specific. Maps: {fit: [lonMin, latMin, lonMax, latMax]}. Scenes: {subject, size, move}.",
+            "additionalProperties": true
+          },
+          "layout": {
+            "type": "object",
+            "description": "Per-aspect overrides: {\"9:16\": {...}, \"16:9\": {...}}",
+            "additionalProperties": true
+          },
+          "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },
+          "assets": { "type": "array", "items": { "type": "string" } },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}
