@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-toba-ash-jwalapuram",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "How a volcano about 2,700 km away (Toba, ~74,000 years ago) buried an Andhra valley in ash, and what the stone tools above and below it say (Jwalapuram, Nandyal district)",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #11 (pitched for world-maps-en · short-explainer-60s; moved to stories-shorts · short-story-60s as a character story). Survival through the eruption is debated and the script says so."
+}

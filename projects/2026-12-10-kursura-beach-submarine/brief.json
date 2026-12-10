@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-kursura-beach-submarine",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "INS Kursura: a Soviet-built submarine that served India for 31 years, escaped the scrapyard and now sits on RK Beach, Visakhapatnam, as a museum",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #19. The haul-out method is unsourced, so the story is built on its service life and second life as a museum."
+}

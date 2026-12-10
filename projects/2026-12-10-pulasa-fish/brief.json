@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-pulasa-fish",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "The Pulasa: one Godavari hilsa's monsoon run upriver, and why a single fish can fetch up to about ₹20,000",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #13 (pitched as short-explainer-60s; written as short-story-60s at the user's request). English script first; the Hindi lead script follows Gate 1 with the same line IDs."
+}

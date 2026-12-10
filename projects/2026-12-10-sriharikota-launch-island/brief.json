@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-sriharikota-launch-island",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Why India launches from Sriharikota: the 1968 trip across a roadless island, and how Earth's spin and an empty sea to the east help every rocket (Tirupati district, formerly Nellore)",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #12 (pitched as india-history-hi + en · short-explainer-60s; told here as a short-story-60s). Hindi leads because Chandrayaan-3 and Mangalyaan are big for Indian viewers; the English script is written first for Gate 1, then translated with the same line IDs."
+}

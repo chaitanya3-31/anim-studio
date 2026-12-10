@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-pootharekulu-paper-sweet",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Atreyapuram's pootharekulu, the 'paper sweet': rice-starch sheets made on the outside of an upturned pot, and how starch sets into a sheet in seconds",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #20 (pitched as short-explainer-60s; written as short-story-60s at the user's request). Callback to #7 (cotton-milk-statue) in L18. English script first; the Hindi lead script follows Gate 1 with the same line IDs."
+}

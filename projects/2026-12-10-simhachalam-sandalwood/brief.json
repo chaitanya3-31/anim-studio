@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-simhachalam-sandalwood",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "The deity at Simhachalam that stays under sandalwood paste all year, and the one day it is uncovered (Chandanotsavam)",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #15 (pitched as short-explainer-60s; written as short-story-60s). English script first for Gate 1; the Hindi lead script follows approval. Reverent tone: the deity is never shown; the reveal is light and the crowd from behind."
+}

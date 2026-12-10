@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-uppada-sea-village",
+  "channel": "world-maps-en",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Uppada, the Andhra fishing village the sea is eating: why less Godavari sand and the Hope Island spit make the waves bite harder",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #16 (pitched as world-maps-en + hi, short-map-40s; written as short-story-60s at the user's request). Channel card lists only map formats; confirm channel at Gate 1 (stories-shorts is the alternative). Feeds long-form idea 3, 'The coast the sea is taking'."
+}

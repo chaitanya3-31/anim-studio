@@ -1,0 +1,36 @@
+# Sources: rrr-heroes-never-met
+
+Status: **draft for Gate 1, not passed.**
+- `(read)`: opened by the script agent on 2026-12-10.
+- `(search excerpt)`: only a web-search summary was seen.
+- Most Rampa details come from journalism and Wikipedia, not archives. A primary or scholarly source is still **to find**, for example the Madras government's 1922–24 Agency reports, or David Arnold's chapter on the Gudem-Rampa risings in *Subaltern Studies I* (1982). Check that reference before citing it.
+
+| # | Fact | Used in | Source (URL) | Date read | Status |
+|---|---|---|---|---|---|
+| 1 | The film shows the two as friends. Its director calls the story fictional, set in an undocumented period of their lives. There is no account of the two ever meeting | L1, L15 | https://www.thenewsminute.com/andhra-pradesh/who-were-sitarama-raju-and-komaram-bheem-real-life-heroes-shown-rrr-162277 (TNM, 25 Mar 2022) ; https://www.thebetterindia.com/267482/ (Divya Sethu, 1 Dec 2021: "a fictitious timeline") | 2026-12-10 | (read) |
+| 2 | The Rampa Rebellion was fought in the Godavari / Visakhapatnam Agency hills, now in Andhra Pradesh | L2 | https://openthemagazine.com/cover-stories/freedom-issue-2018/descendants/when-the-hills-had-eyes (V Shoba, Open, 2018) ; TNM (as row 1: "regions which now fall within Andhra Pradesh and Telangana") ; https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju (pointer) | 2026-12-10 | (read) |
+| 3 | The Madras Forest Act, 1882, restricted Adivasi movement and barred podu (shifting) cultivation | L2 | TNM (as row 1) ; thebetterindia.com (as row 1) ; https://thehansindia.com/posts/index/Life-Style/2016-08-10/Alluri-Seetha-Rama-Raju-A-folk-hero-of-Rampa-Rebellion/247691 (K V Kurmanath, 10 Aug 2016) | 2026-12-10 | (read). On-screen 1882: 3 sites |
+| 4 | Adivasis were made to do forced labour on government road-building for very little or no pay (A J Happell's report of 21 Apr 1923 names it as a cause) | L3 | openthemagazine.com (as row 2) ; https://wagtail.ruralindiaonline.org/en/articles/godavari-and-the-police-still-await-an-attack/ (P Sainath, PARI, first in The Times of India 1997: "forced, often unpaid, labour") | 2026-12-10 | (read) |
+| 5 | Raju took sannyasa (became an ascetic) at about 18 and lived among the hill tribes as a herbal healer; he gave education and medical help | L4 | Wikipedia (as row 2) ; thehansindia.com (as row 3) | 2026-12-10 | (read) |
+| 6 | 22–24 Aug 1922: he and a few hundred followers (300 to 500 by different counts) raided the Chintapalli, Krishnadevipeta and Rajavommangi police stations on consecutive days and took their guns (26 muskets and about 2,500 rounds) | L5, L6 | Wikipedia (as row 2) ; openthemagazine.com (as row 2: KD Peta on 23 Aug was the "second consecutive success") ; thehansindia.com (as row 3: Chintapalli on 22 Aug, with over 300) | 2026-12-10 | (read). On-screen 1922: 3 sites |
+| 7 | He announced the date and time of attacks in advance and dared officers to stop him. The "chilli post" (mirapakaya tapa) was an arrow carrying green chillies and a message | L7 | thehansindia.com (as row 3: "announced the date and time of attacks in advance") ; Wikipedia (as row 2: arrow and green chillies with the time and place) ; https://www.inkl.com/news/commemorating-alluri-s-chilli-post (The Hindu syndicated; page returned 403) | 2026-12-10 | (read) for Hans India and Wikipedia; (search excerpt) for The Hindu. Told as "accounts say" |
+| 8 | After each raid he left a letter he signed himself, listing what was taken, in the station diary | L8 | thehansindia.com (as row 3) ; Wikipedia (as row 2) | 2026-12-10 | (read) |
+| 9 | A British report called him "a member of some Calcutta secret society" | L9 | ruralindiaonline (as row 4) ; **second site to find** | 2026-12-10 | (read), one site only |
+| 10 | The Malabar Special Police were brought in, then the Assam Rifles (at Narsipatnam on 27 Jan 1924) | L10 | openthemagazine.com (as row 2) ; thehansindia.com (as row 3) ; ruralindiaonline (as row 4) | 2026-12-10 | (read) |
+| 11 | He was captured and killed on 7 May 1924, after a manhunt of nearly two years (Aug 1922 to May 1924 is 21 months). His age: 25, 26 or 27, depending on the birth year (1897 or 1898) | L10, L11 | TNM (as row 1) ; openthemagazine.com (as row 2: at Mampa, aged 26) ; Wikipedia (as row 2: at Koyyuru) ; ruralindiaonline (as row 4: aged 27) | 2026-12-10 | (read). On-screen 1924 and "2 years": 3+ sites. Place differs (Mampa / Koyyuru): not used |
+| 12 | Komaram Bheem was a Gond leader from Adilabad (today's Telangana). He fought against the last Nizam of Hyderabad's rule, waging guerrilla war from Jodeghat from 1928 to 1940 | L13 | TNM (as row 1) ; thebetterindia.com (as row 1) | 2026-12-10 | (read) |
+| 13 | Computed: Chintapalli (17.8667° N, 82.3500° E) to Jodeghat (Kumuram Bheem Tribal Museum, 19.3678° N, 79.1610° E) is about 375 km great-circle, with Jodeghat to the west-northwest, so "hundreds of kilometres west" | L13 | own calculation (haversine, R = 6,371 km). Coordinates: https://en.wikipedia.org/wiki/Kumuram_Bheem_Tribal_Museum ; https://wikiwand.com/EN/Chintapalle,_Visakhapatnam_district | 2026-12-10 | computed; coordinates (search excerpt) |
+| 14 | Bheem's slogan "Jal, Jangal, Zameen" (water, forest, land). He was killed by the Nizam's forces at Jodeghat in 1940 (TNM gives 14 or 18 Oct; The Better India says Sept) | L14 | TNM (as row 1) ; thebetterindia.com (as row 1) | 2026-12-10 | (read). On-screen 1940: 2 sites. The exact day conflicts, so only the year is used |
+
+## Left out
+- **Bheem's name spoken aloud.** It appears only on his toy's name tag, which keeps the spoken names to one (format rule). The user may prefer to say both names at Gate 1. That costs about 3 words.
+- **The ₹10,000 reward** (TNM, Hans India, Wikipedia agree) and the **"over ₹40 lakh"** cost of the campaign (Hans India says "reportedly"; Wikipedia gives ₹4 million). Both are true enough to use; they were cut for length. Either one could replace L9 if the joke doesn't land.
+- **26 muskets and about 2,500 rounds** (Open, Wikipedia). Not needed on screen.
+- **How he was killed** ("tied to a tree" and shot, per The Better India and Wikipedia; Open rejects the version where he surrendered). Violence stays off-screen, so the script states the death and nothing more.
+- **The ambush at Damanapalle ghat** (two British officers killed, per Open), and **village burnings** by the authorities (Wikipedia). Violent detail, and off-tone for a 60 s story.
+- **Bheem heard of Raju's revolt while working in Assam's tea gardens** (TNM, The Better India). A good near-miss detail that could replace L14's second half if the user wants more of Bheem.
+- **"Raju was never a police officer"** (pitch note). It is true: he lived as an ascetic (rows 5, 8). We don't say it, because that means describing the film's version of him, and we never recreate the film.
+- **Raju's birth year (1897 or 1898) and birthplace** (Mogallu, Pandrangi or Bhimavaram in different sources). Not needed.
+- **Bheem's father killed by forest officials** (TNM, The Better India). Violent, and costs length.
+- **The British offer of 50 acres** to Raju (PARI only).
+- **Legacy:** Alluri Sitharama Raju district (2022) and the airport named after him. Not needed in 60 s.

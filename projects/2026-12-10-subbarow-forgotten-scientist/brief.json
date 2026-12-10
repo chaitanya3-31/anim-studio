@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-subbarow-forgotten-scientist",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Yellapragada Subbarow of Bhimavaram: a night hospital cleaner at Harvard who never got a permanent post there, then led the team behind folic acid's synthesis, Aureomycin and methotrexate, and died in 1948 almost unknown",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Source: docs/pitches/andhra-pradesh.md #8. Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Hindi re-voice after English approval."
+}

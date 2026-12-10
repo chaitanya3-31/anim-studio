@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-rrr-heroes-never-met",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "The two heroes of the film RRR never met: Alluri Sitarama Raju's Rampa Rebellion (Godavari hills, Aug 1922 to May 1924, today's Andhra Pradesh) and Komaram Bheem's fight against the Nizam's Hyderabad State (today's Telangana, killed 1940)",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Source: docs/pitches/andhra-pradesh.md #6. Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. English script first; the Hindi script is written after Gate 1. The film is named in words only: no posters, stills, costumes or scenes recreated."
+}

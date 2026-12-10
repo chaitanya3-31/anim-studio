@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-regent-diamond",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "The Regent Diamond: a 410-carat stone from Andhra's Krishna valley that legend says left India hidden in a man's leg, ended up on Napoleon's sword, and was left behind by the 2025 Louvre thieves",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #2. Shares the Krishna-valley diamond belt with #3 (2026-12-10-kurnool-diamond-hunt) and #4 (2026-12-10-kohinoor-mines-underwater); each stands alone, with no shared lines or beats."
+}

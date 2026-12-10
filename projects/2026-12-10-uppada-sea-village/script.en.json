@@ -1,0 +1,24 @@
+{
+  "videoId": "2026-12-10-uppada-sea-village",
+  "lang": "en",
+  "lines": [
+    { "id": "L1", "beat": "hook", "say": "Imagine you still have the key to your old house, and the house is standing in the sea.", "show": "Imagine you still have the key to your old house, and the house is standing in the sea.", "anchors": { "key": "key", "sea": "sea" }, "sources": [1], "estSeconds": 4.6 },
+    { "id": "L2", "beat": "setup", "say": "This is Uppada, a fishing village near Kakinada, on the Andhra coast.", "show": "Uppada, a fishing village near Kakinada, Andhra Pradesh", "anchors": { "place": "Uppada" }, "sources": [2], "estSeconds": 3.3 },
+    { "id": "L3", "beat": "setup", "say": "A state study says the sea takes about one point two three metres of shore a year, on average.", "show": "A state study: about 1.23 m of shore a year, on average (1989–2018)", "anchors": { "rate": "metres" }, "sources": [3], "estSeconds": 5.0 },
+    { "id": "L4", "beat": "setup", "say": "Slower than a snail, but this snail never takes a day off.", "show": "Slower than a snail, but this snail never takes a day off.", "anchors": { "snail": "Slower", "day": "day" }, "estSeconds": 3.0 },
+    { "id": "L5", "beat": "mocker", "say": "In twenty ten, a wall of giant sand sausages goes up along the shore.", "show": "2010: a wall of 'geotubes', giant sand-filled tubes", "anchors": { "wall": "wall", "sausages": "sausages" }, "sources": [4], "estSeconds": 3.6 },
+    { "id": "L6", "beat": "mocker", "say": "Its promise to the sea, 'This far, and no further.'", "show": "'This far, and no further.'", "anchors": { "promise": "promise", "further": "further" }, "estSeconds": 2.8 },
+    { "id": "L7", "beat": "hero-calm", "say": "The sea just waits for the cyclones.", "show": "The sea just waits for the cyclones.", "anchors": { "cyclones": "cyclones" }, "sources": [4], "estSeconds": 2.2 },
+    { "id": "L8", "beat": "escalation", "say": "Cyclones in twenty sixteen and twenty nineteen tear most of it apart.", "show": "2016 and 2019: cyclones tear most of it apart.", "anchors": { "tear": "tear" }, "sources": [4], "estSeconds": 3.4 },
+    { "id": "L9", "beat": "escalation", "say": "Along the shore, one family loses its first house.", "show": "One family loses its first house.", "anchors": { "first": "first" }, "sources": [5], "estSeconds": 2.5 },
+    { "id": "L10", "beat": "escalation", "say": "Years later, the second.", "show": "Years later, the second.", "anchors": { "second": "second" }, "sources": [5], "estSeconds": 1.5 },
+    { "id": "L11", "beat": "escalation", "say": "Now they live in their third.", "show": "Now they live in their third.", "anchors": { "third": "third" }, "sources": [5], "estSeconds": 1.8 },
+    { "id": "L12", "beat": "escalation", "say": "And in one single year, twenty seventeen to eighteen, about twenty-six metres of shore are gone.", "show": "2017–18: about 26 m of shore, in a single year", "anchors": { "amount": "twenty-six" }, "sources": [3], "estSeconds": 4.5 },
+    { "id": "L13", "beat": "wait", "say": "Wait, it's the same old sea, so why is it biting harder here?", "show": "Wait, it's the same old sea, so why is it biting harder here?", "anchors": { "wait": "Wait", "bite": "biting" }, "estSeconds": 3.4 },
+    { "id": "L14", "beat": "explanation", "say": "Rivers feed beaches, and the Godavari brings sand like a postman.", "show": "Rivers feed beaches. The Godavari brings the sand.", "anchors": { "postman": "postman" }, "sources": [6], "estSeconds": 3.1 },
+    { "id": "L15", "beat": "explanation", "say": "Now the post gets stuck at dams upstream, and the sediment falls by over half.", "show": "Dams upstream trap it: the river's sediment falls by more than half since the 1970s.", "anchors": { "dams": "dams", "half": "half" }, "sources": [7], "estSeconds": 3.9 },
+    { "id": "L16", "beat": "explanation", "say": "And a sand spit nearby, Hope Island, bends the waves onto Uppada, scientists say.", "show": "A sand spit, Hope Island, bends the waves onto Uppada, researchers say.", "anchors": { "spit": "spit", "bend": "bends" }, "sources": [8], "estSeconds": 4.0 },
+    { "id": "L17", "beat": "payoff", "say": "Reports put the loss at about a hundred and twenty-seven acres, and residents say hundreds of houses are gone, even a temple.", "show": "About 127 acres lost (as reported). Residents say hundreds of houses, even a temple.", "anchors": { "acres": "acres", "temple": "temple" }, "sources": [9, 10], "estSeconds": 6.0 },
+    { "id": "L18", "beat": "payoff-loop", "say": "Somewhere in Uppada, someone still has the key to a house in the sea.", "show": "Somewhere in Uppada, someone still has the key to a house in the sea.", "anchors": { "key": "key", "sea": "sea" }, "sources": [1], "estSeconds": 3.7 }
+  ]
+}

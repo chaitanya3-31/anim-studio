@@ -16,7 +16,7 @@ A true story you've never heard, told in under a minute, with a twist you didn't
 
 ## Lanes and formats
 - Formats: `short-story-60s`.
-- Styles: `stickman-story`.
+- Styles: `stickman-story`, `lacquer-toy-3d` (Blender, draft).
 
 ## Title rule
 The most impossible-sounding true version of the story; if it could be a school lesson, rewrite it [Caesar].

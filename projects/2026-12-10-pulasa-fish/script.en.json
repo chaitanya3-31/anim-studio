@@ -1,0 +1,21 @@
+{
+  "videoId": "2026-12-10-pulasa-fish",
+  "lang": "en",
+  "lines": [
+    { "id": "L1", "beat": "hook", "say": "Every monsoon, fishermen on the Godavari wait for one fish, like fans outside a film star's house.", "show": "Every monsoon, fishermen on the Godavari wait for one fish, like fans outside a film star's house.", "anchors": { "fish": "fish", "fans": "fans" }, "sources": [4], "estSeconds": 4.5 },
+    { "id": "L2", "beat": "setup", "say": "Just one of these fish can sell for up to about twenty thousand rupees.", "show": "Just ONE of these fish can sell for up to about ₹20,000.", "anchors": { "price": "thousand" }, "sources": [1], "estSeconds": 3.7 },
+    { "id": "L3", "beat": "setup", "say": "In the Bay of Bengal, she's a hilsa, and locals call her Ilasa.", "show": "In the sea, she's a hilsa. Locals call her 'Ilasa'.", "anchors": { "sea": "Bengal", "name": "Ilasa" }, "sources": [2, 3], "estSeconds": 3.5 },
+    { "id": "L4", "beat": "setup", "say": "Then monsoon floods turn the Godavari brown with mud, and she turns towards it.", "show": "Monsoon floods turn the Godavari brown with mud, and she turns towards it.", "anchors": { "mud": "mud", "turn": "towards" }, "sources": [4, 5], "estSeconds": 3.8 },
+    { "id": "L5", "beat": "mocker", "say": "A crab at the river mouth yells, 'Wrong way, the sea is behind you!'", "show": "'Wrong way, the sea is behind you!'", "anchors": { "crab": "crab", "yell": "Wrong" }, "estSeconds": 3.9 },
+    { "id": "L6", "beat": "hero-calm", "say": "She swims on, straight into the flood, like she's late for her own wedding.", "show": "She swims on, straight into the flood.", "anchors": { "flood": "flood", "wedding": "wedding" }, "sources": [5], "estSeconds": 3.7 },
+    { "id": "L7", "beat": "escalation", "say": "At the river mouth, the first nets are already waiting.", "show": "At the river mouth, the first nets are already waiting.", "anchors": { "nets": "nets" }, "sources": [6], "estSeconds": 2.6 },
+    { "id": "L8", "beat": "escalation", "say": "Further up, in Yanam, a little piece of Puducherry inside Andhra, the nets get thicker.", "show": "Further up: Yanam, a piece of Puducherry inside Andhra Pradesh.", "anchors": { "yanam": "Yanam", "thicker": "thicker" }, "sources": [6, 7], "estSeconds": 4.1 },
+    { "id": "L9", "beat": "escalation", "say": "About twelve hours in, she reaches the barrage at Dowleswaram, the end of her road, and fishermen are waiting there too.", "show": "About 12 hours in: the Dowleswaram barrage, the end of her road.", "anchors": { "barrage": "barrage", "road": "road" }, "sources": [8], "estSeconds": 5.5 },
+    { "id": "L10", "beat": "wait", "say": "Wait, why would a sea fish swim into a muddy, crowded river at all?", "show": "Wait, why would a sea fish swim into a muddy, crowded river at all?", "anchors": { "wait": "Wait" }, "estSeconds": 3.6 },
+    { "id": "L11", "beat": "explanation", "say": "To lay her eggs, hundreds of thousands of them, and muddy fresh water is their nursery.", "show": "To lay her eggs: hundreds of thousands of them, in a muddy freshwater nursery.", "anchors": { "eggs": "eggs", "nursery": "nursery" }, "sources": [5, 9, 10], "estSeconds": 4.3 },
+    { "id": "L12", "beat": "explanation", "say": "And the switch from salt water to fresh changes her, people swear she seasons herself on the way.", "show": "Salt water to fresh water changes her. People swear she seasons herself on the way.", "anchors": { "switch": "switch", "seasons": "seasons" }, "sources": [11], "estSeconds": 4.7 },
+    { "id": "L13", "beat": "payoff", "say": "By now, locals say, Ilasa has a new name, Pulasa.", "show": "Ilasa → PULASA", "anchors": { "reveal": "Pulasa" }, "sources": [3], "estSeconds": 3.0 },
+    { "id": "L14", "beat": "payoff", "say": "A local saying goes, eat Pulasa even if you have to pawn your mangalsutra.", "show": "'Eat Pulasa, even if you have to pawn your mangalsutra.' (a local saying)", "anchors": { "pawn": "pawn" }, "sources": [12], "estSeconds": 3.7 },
+    { "id": "L15", "beat": "payoff-loop", "say": "And next monsoon, the fans are back on the riverbank, waiting for their star.", "show": "And next monsoon, the fans are back on the riverbank, waiting for their star.", "anchors": { "star": "star" }, "sources": [4], "estSeconds": 3.6 }
+  ]
+}

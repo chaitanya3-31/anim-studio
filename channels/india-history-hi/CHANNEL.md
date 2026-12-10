@@ -16,7 +16,7 @@ Status: draft. Name and voice to be decided.
 
 ## Lanes and formats
 - Formats: `short-map-40s`, `short-explainer-60s`, `short-story-60s`.
-- Styles: `map-collage`, `flat-vector-science`, `stickman-story`.
+- Styles: `map-collage`, `flat-vector-science`, `stickman-story`, `lacquer-toy-3d` (Blender, draft).
 
 ## Title rule
 Hindi first, plain words, one specific place or person plus the surprise ("1961 तक गोवा पुर्तगाल का क्यों रहा?").

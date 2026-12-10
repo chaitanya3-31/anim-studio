@@ -59,8 +59,8 @@ Before Gate 1, each video's `sources.md` must open its sources and add a second 
 - **Titles:** "The Fields Where Rain Brings Diamonds" · "बारिश के बाद यहाँ लोग खेतों में हीरे क्यों ढूंढते हैं?"
 
 **4. Koh-i-Noor mines underwater.**
-- **Facts:** The Koh-i-Noor and the Hope are *believed* to come from the Krishna-valley mines; no record proves it. A 2024 study points to the Wajrakarur kimberlite (Anantapur) as the source rock. The Kollur–Paritala fields are flooded by the Pulichintala reservoir, though Kollur village is not.
-- **Sources:** deccanchronicle.com (diamond belt submerged, 2019) ; gizmodo.com (Hope and Koh-i-Noor geology).
+- **Facts:** The Koh-i-Noor and the Hope are *believed* to come from the Krishna-valley mines; no record proves it. A 2024 study points to the Wajrakarur kimberlite (Anantapur) as the source rock. Kollur's diamond fields are flooded by the Pulichintala reservoir; Kollur village itself is not, and neither are Paritala's fields (corrected 2026-12-10).
+- **Sources:** deccanchronicle.com (diamond belt submerged, 2016) ; gizmodo.com (Hope and Koh-i-Noor geology).
 
 **5. Tirumala hair.** `(search excerpt)`
 - **Facts:** TTD's first hair e-auction in 2011 earned about ₹133 crore. Grade-I hair has fetched about ₹20,000/kg, the lowest grades about ₹77–80/kg. One 27-day period saw about 12.4 lakh tonsures. Buyers export it to the US, Europe, China and Japan, mostly for wigs.
@@ -136,6 +136,22 @@ Before Gate 1, each video's `sources.md` must open its sources and add a second 
 **20. Pootharekulu.**
 - **Facts:** From Atreyapuram (Konaseema), GI tag on 14 June 2023. The GI group is named after Arthur Cotton, a callback to #7. Show how the rice-starch sheets are made, with the method sourced before scripting.
 - **Source:** ruralindiaonline.org ("Atreyapuram's delicate rice-paper sweet").
+
+## Scripts (drafted 2026-12-10, Gate 1 not passed)
+All 20 are written as `short-story-60s` stories in the `lacquer-toy-3d` Blender style. Each folder under `projects/2026-12-10-<slug>/` has `script.en.json`, `sources.md`, `blender-plan.md`, `brief.json` and `NOTES.md`; NOTES lists the open fact checks.
+
+| # | Folder slug | # | Folder slug |
+|---|---|---|---|
+| 1 | ongole-to-brazil | 11 | toba-ash-jwalapuram |
+| 2 | regent-diamond | 12 | sriharikota-launch-island |
+| 3 | kurnool-diamond-hunt | 13 | pulasa-fish |
+| 4 | kohinoor-mines-underwater | 14 | lambasingi-snow-myth |
+| 5 | tirumala-hair | 15 | simhachalam-sandalwood |
+| 6 | rrr-heroes-never-met | 16 | uppada-sea-village |
+| 7 | cotton-milk-statue | 17 | nagarjunakonda-moved-uphill |
+| 8 | subbarow-forgotten-scientist | 18 | lepakshi-hanging-pillar |
+| 9 | indian-hercules | 19 | kursura-beach-submarine |
+| 10 | prakasam-bares-chest | 20 | pootharekulu-paper-sweet |
 
 ## Backups
 - Pingali Venkayya, flag designer, died poor in 1963.

@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-lambasingi-snow-myth",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Does it snow in Andhra? A hopeful tourist in Lambasingi (ASR district) wakes to frost on the grass and learns why clear, still nights freeze the grass",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #14 (pitched as india-history-hi · short-explainer-60s; told here as a second-person short-story-60s). Myth-buster kept kind to the village and its visitors. English script first for Gate 1, then Hindi with the same line IDs."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-tirumala-hair",
+  "channel": "india-history-hi",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Where the hair offered at Tirumala goes: one braid's journey from the hill to a wig across the world",
+  "languages": ["en", "hi"],
+  "leadLanguage": "hi",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #5 (pitched as short-explainer-60s; written as short-story-60s). English script first for Gate 1; the Hindi lead script follows approval. Respect rules: no deity, no sanctum, pilgrims from behind, tonsure treated as an offering."
+}
