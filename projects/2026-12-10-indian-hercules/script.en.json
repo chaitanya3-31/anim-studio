@@ -1,0 +1,23 @@
+{
+  "videoId": "2026-12-10-indian-hercules",
+  "lang": "en",
+  "lines": [
+    { "id": "L1", "beat": "hook", "say": "Accounts say this man let an elephant walk over his chest, on purpose.", "show": "Accounts say this man let an elephant walk over his chest, on purpose.", "anchors": { "elephant": "elephant", "purpose": "purpose" }, "sources": [1], "estSeconds": 3.4 },
+    { "id": "L2", "beat": "hook", "say": "Most people would call that a very bad day, he called it a show.", "show": "Most people would call that a very bad day. He called it a show.", "anchors": { "show": "show" }, "estSeconds": 3.3 },
+    { "id": "L3", "beat": "setup", "say": "He's born around eighteen eighty-two in Veeraghattam, a village in Andhra, and loses his mother as a child.", "show": "Born around 1882 in Veeraghattam, Andhra. He loses his mother as a child.", "anchors": { "village": "Veeraghattam", "mother": "mother" }, "sources": [2], "estSeconds": 4.6 },
+    { "id": "L4", "beat": "setup", "say": "He has no interest in school, so his father sends him to an uncle, a police inspector in Vizianagaram.", "show": "No interest in school, so he's sent to an uncle, a police inspector in Vizianagaram.", "anchors": { "school": "school", "uncle": "uncle" }, "sources": [3], "estSeconds": 4.7 },
+    { "id": "L5", "beat": "mocker", "say": "Books put him to sleep.", "show": "Books put him to sleep.", "anchors": { "sleep": "sleep" }, "estSeconds": 1.5 },
+    { "id": "L6", "beat": "hero-calm", "say": "So he walks into a gym instead, and learns kusti, Indian wrestling.", "show": "So he walks into a gym instead, and learns kusti.", "anchors": { "gym": "gym", "kusti": "kusti" }, "sources": [3], "estSeconds": 3.1 },
+    { "id": "L7", "beat": "escalation", "say": "First, accounts say, he snaps steel chains.", "show": "First, he snaps steel chains.", "anchors": { "snap": "chains" }, "sources": [4], "estSeconds": 2.1 },
+    { "id": "L8", "beat": "escalation", "say": "Then he holds back two cars pulling in opposite directions.", "show": "Then he holds back 2 cars pulling in opposite directions.", "anchors": { "cars": "cars" }, "sources": [4], "estSeconds": 2.7 },
+    { "id": "L9", "beat": "escalation", "say": "In nineteen eleven, in Madras, officials watch an elephant cross his chest.", "show": "1911, Madras: officials watch an elephant cross his chest.", "anchors": { "year": "eleven", "cross": "cross" }, "sources": [4], "estSeconds": 3.3 },
+    { "id": "L10", "beat": "escalation", "say": "He builds his own circus, and takes it on the road.", "show": "He builds his own circus, and takes it on the road.", "anchors": { "circus": "circus" }, "sources": [5], "estSeconds": 2.6 },
+    { "id": "L11", "beat": "wait", "say": "Wait, an Andhra strongman at Buckingham Palace?", "show": "Wait, an Andhra strongman at Buckingham Palace?", "anchors": { "palace": "Palace" }, "estSeconds": 2.4 },
+    { "id": "L12", "beat": "explanation", "say": "Accounts say the British king watches his show there, and calls him the Indian Hercules.", "show": "Accounts say the British king calls him the 'Indian Hercules'.", "anchors": { "title": "Hercules" }, "sources": [6], "estSeconds": 3.9 },
+    { "id": "L13", "beat": "payoff", "say": "People say his portrait ended up on a palace wall in London.", "show": "People say his portrait ended up on a palace wall in London.", "anchors": { "portrait": "portrait" }, "sources": [6], "estSeconds": 2.9 },
+    { "id": "L14", "beat": "payoff", "say": "At home, they give him a bigger name, Kaliyuga Bheema.", "show": "At home, they call him Kaliyuga Bheema.", "anchors": { "bheema": "Bheema" }, "sources": [6], "estSeconds": 2.7 },
+    { "id": "L15", "beat": "payoff", "say": "Later, he trains young men to be as strong as he is.", "show": "Later, he trains young men to be as strong as he is.", "anchors": { "train": "trains" }, "sources": [7], "estSeconds": 2.7 },
+    { "id": "L16", "beat": "payoff", "say": "Today, a stadium in Srikakulam carries his name, Kodi Rammurthy Naidu.", "show": "Today, a stadium in Srikakulam carries his name: Kodi Rammurthy Naidu.", "anchors": { "stadium": "stadium", "name": "Naidu" }, "sources": [7], "estSeconds": 3.2 },
+    { "id": "L17", "beat": "payoff-loop", "say": "Not bad for a boy who skipped his homework, and let an elephant walk over him instead.", "show": "Not bad for a boy who skipped his homework, and let an elephant walk over him instead.", "anchors": { "elephant": "elephant" }, "estSeconds": 3.9 }
+  ]
+}

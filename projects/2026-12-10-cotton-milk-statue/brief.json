@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-cotton-milk-statue",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Why Andhra farmers pour milk over a British officer's statue every year (Sir Arthur Cotton and the Godavari anicut)",
+  "languages": ["en", "hi"],
+  "leadLanguage": "en",
+  "aspects": ["9:16"],
+  "targetSeconds": [55, 65],
+  "voice": { "source": "own" },
+  "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #7."
+}
