@@ -4,10 +4,21 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "Tanguturi Prakasam, from a poor village boy and second-grade pleader to the Madras lawyer who bared his chest to armed police at a 1928 Simon Commission protest, earning the name Andhra Kesari",
-  "languages": ["en", "hi"],
+  "languages": [
+    "en",
+    "hi",
+    "te"
+  ],
   "leadLanguage": "hi",
-  "aspects": ["9:16"],
-  "targetSeconds": [55, 65],
-  "voice": { "source": "own" },
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    65
+  ],
+  "voice": {
+    "source": "own"
+  },
   "notes": "Source: docs/pitches/andhra-pradesh.md #10. Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. English script first; the Hindi script is written after Gate 1. The firing and the protester's death are hedged as 'reports say' and never shown."
 }

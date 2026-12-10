@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-10-afternoon-wind",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Original fable: an old fisherman with a patched sail waits for the afternoon sea breeze and tows his nephew's dead engine boat home (land and sea heating)",
+  "languages": [
+    "te",
+    "hi",
+    "en"
+  ],
+  "leadLanguage": "te",
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    70
+  ],
+  "voice": {
+    "source": "own"
+  },
+  "notes": "ORIGINAL FICTION (a fable written for this channel, not a true story); the science in the explanation beat is real and listed in sources.md. Label it as a story on screen and in the description. Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion."
+}

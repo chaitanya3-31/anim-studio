@@ -27,4 +27,7 @@ Run the machine checks in `doctrine/gates.md` (length, sources, fact gate, hook)
 with the total word count and estimated length. **Wait for approval.** Record it in `NOTES.md`.
 
 ## Second language
-Write `script.<lang>.json` with the same line IDs and anchor names. Re-check length: Hindi usually runs longer.
+Write `script.<lang>.json` with the same line IDs and anchor names. Re-check length: Hindi usually runs longer in words, Telugu much shorter (it joins postpositions onto the word).
+- Transcreate, don't translate: write each line the way a storyteller would say it in that language, but never add, drop or change a fact, a number or a hedge.
+- Hindi follows `doctrine/hindi.md`; Telugu follows `doctrine/telugu.md`.
+- After any script edit, re-run `python scripts/reading_copy.py` so the reading copies in `docs/stories/` match.

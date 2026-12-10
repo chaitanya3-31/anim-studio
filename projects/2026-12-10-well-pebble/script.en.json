@@ -1,0 +1,210 @@
+{
+  "videoId": "2026-12-10-well-pebble",
+  "lang": "en",
+  "lines": [
+    {
+      "id": "L1",
+      "beat": "hook",
+      "say": "A boy drops one pebble into this well, and tells the whole village exactly how deep it is.",
+      "show": "A boy drops 1 pebble into this well, and tells the whole village exactly how deep it is.",
+      "anchors": {
+        "drop": "pebble"
+      },
+      "estSeconds": 4.7
+    },
+    {
+      "id": "L2",
+      "beat": "setup",
+      "say": "The old village well needs a new rope, and nobody alive remembers its depth.",
+      "show": "The old village well needs a new rope, and nobody alive remembers its depth.",
+      "anchors": {
+        "well": "rope"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L3",
+      "beat": "setup",
+      "say": "The rope seller says sixty metres, to be safe, and that much rope costs a month of vegetables.",
+      "show": "The rope seller says 60 metres, to be safe, and that much rope costs a month of vegetables.",
+      "anchors": {
+        "rope": "sixty"
+      },
+      "estSeconds": 4.7
+    },
+    {
+      "id": "L4",
+      "beat": "hero-calm",
+      "say": "Chinna picks up a pebble, and opens the stopwatch on his mother's phone.",
+      "show": "Chinna picks up a pebble, and opens the stopwatch on his mother's phone.",
+      "anchors": {
+        "phone": "stopwatch"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L5",
+      "beat": "mocker",
+      "say": "The rope seller laughs, \"Phones are for cricket scores, boy.\"",
+      "show": "The rope seller laughs, \"Phones are for cricket scores, boy.\"",
+      "anchors": {
+        "mock": "laughs"
+      },
+      "estSeconds": 2.6
+    },
+    {
+      "id": "L6",
+      "beat": "escalation",
+      "say": "First pebble, he lets go, the village holds its breath, plop, two point one seconds.",
+      "show": "First pebble, he lets go, the village holds its breath, plop, 2.1 seconds.",
+      "anchors": {
+        "one": "plop"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.9
+    },
+    {
+      "id": "L7",
+      "beat": "escalation",
+      "say": "Second pebble, one point nine.",
+      "show": "Second pebble, 1.9.",
+      "anchors": {
+        "two": "nine"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 1.3
+    },
+    {
+      "id": "L8",
+      "beat": "escalation",
+      "say": "Third pebble, two seconds flat, and a frog files a complaint.",
+      "show": "Third pebble, 2.0 seconds flat, and a frog files a complaint.",
+      "anchors": {
+        "three": "frog"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 2.9
+    },
+    {
+      "id": "L9",
+      "beat": "escalation",
+      "say": "\"About twenty metres,\" says Chinna, \"buy twenty-five.\"",
+      "show": "\"About 20 metres,\" says Chinna, \"buy 25.\"",
+      "anchors": {
+        "answer": "twenty"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 1.8
+    },
+    {
+      "id": "L10",
+      "beat": "escalation",
+      "say": "The rope seller demands proof, so they tie a stone to a string and lower it, hand over hand.",
+      "show": "The rope seller demands proof, so they tie a stone to a string and lower it, hand over hand.",
+      "anchors": {
+        "string": "string"
+      },
+      "estSeconds": 5.0
+    },
+    {
+      "id": "L11",
+      "beat": "escalation",
+      "say": "The string goes slack at just under twenty metres.",
+      "show": "The string goes slack at just under 20 metres.",
+      "anchors": {
+        "stop": "slack"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 2.4
+    },
+    {
+      "id": "L12",
+      "beat": "wait",
+      "say": "Wait, how does a falling pebble measure anything?",
+      "show": "Wait, how does a falling pebble measure anything?",
+      "anchors": {
+        "wait": "Wait"
+      },
+      "estSeconds": 2.1
+    },
+    {
+      "id": "L13",
+      "beat": "explanation",
+      "say": "Everything falls by the same rule, about five metres in the first second, and twenty metres by the end of the next.",
+      "show": "Everything falls by the same rule, about 5 metres in the first second, and 20 metres by the end of the next.",
+      "anchors": {
+        "five": "five"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 5.8
+    },
+    {
+      "id": "L14",
+      "beat": "explanation",
+      "say": "Big stone or tiny pebble, it doesn't matter, two seconds of falling always means about twenty metres.",
+      "show": "Big stone or tiny pebble, it doesn't matter, 2 seconds of falling always means about 20 metres.",
+      "anchors": {
+        "same": "matter"
+      },
+      "sources": [
+        2
+      ],
+      "estSeconds": 4.5
+    },
+    {
+      "id": "L15",
+      "beat": "explanation",
+      "say": "The well was holding a tape measure all along, called gravity.",
+      "show": "The well was holding a tape measure all along, called gravity.",
+      "anchors": {
+        "gravity": "gravity"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 2.9
+    },
+    {
+      "id": "L16",
+      "beat": "payoff",
+      "say": "The village buys twenty-five metres, and saves enough for a month of vegetables.",
+      "show": "The village buys 25 metres, and saves enough for a month of vegetables.",
+      "anchors": {
+        "save": "saves"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L17",
+      "beat": "payoff",
+      "say": "The rope seller quietly downloads a stopwatch.",
+      "show": "The rope seller quietly downloads a stopwatch.",
+      "anchors": {
+        "download": "downloads"
+      },
+      "estSeconds": 1.8
+    },
+    {
+      "id": "L18",
+      "beat": "payoff-loop",
+      "say": "And now, whenever someone asks how deep a well is, a boy just drops one pebble.",
+      "show": "And now, whenever someone asks how deep a well is, a boy just drops 1 pebble.",
+      "anchors": {
+        "loop": "pebble"
+      },
+      "estSeconds": 4.2
+    }
+  ]
+}

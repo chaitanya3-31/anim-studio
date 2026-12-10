@@ -1,0 +1,195 @@
+{
+  "videoId": "2026-12-10-potter-ear",
+  "lang": "en",
+  "lines": [
+    {
+      "id": "L1",
+      "beat": "hook",
+      "say": "This potter can barely see, yet she refuses to sell the most beautiful pot in her yard.",
+      "show": "This potter can barely see, yet she refuses to sell the most beautiful pot in her yard.",
+      "anchors": {
+        "refuse": "refuses"
+      },
+      "estSeconds": 4.5
+    },
+    {
+      "id": "L2",
+      "beat": "setup",
+      "say": "It's the week before summer, and forty water pots sit drying in rows.",
+      "show": "It's the week before summer, and 40 water pots sit drying in rows.",
+      "anchors": {
+        "rows": "forty"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L3",
+      "beat": "setup",
+      "say": "A man in a shiny car wants the big painted one, and offers double.",
+      "show": "A man in a shiny car wants the big painted one, and offers double.",
+      "anchors": {
+        "car": "double"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L4",
+      "beat": "setup",
+      "say": "She raps it with one knuckle, and it answers, thud.",
+      "show": "She raps it with one knuckle, and it answers, thud.",
+      "anchors": {
+        "thud": "thud"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 2.6
+    },
+    {
+      "id": "L5",
+      "beat": "hero-calm",
+      "say": "\"This one stays,\" she says, and hands him a plain pot.",
+      "show": "\"This one stays,\" she says, and hands him a plain pot.",
+      "anchors": {
+        "plain": "plain"
+      },
+      "estSeconds": 2.9
+    },
+    {
+      "id": "L6",
+      "beat": "mocker",
+      "say": "He laughs, \"Grandma, you can't even see which one is prettier.\"",
+      "show": "He laughs, \"Grandma, you can't even see which one is prettier.\"",
+      "anchors": {
+        "mock": "laughs"
+      },
+      "estSeconds": 2.9
+    },
+    {
+      "id": "L7",
+      "beat": "escalation",
+      "say": "She taps the plain pot, and it rings like a school bell.",
+      "show": "She taps the plain pot, and it rings like a school bell.",
+      "anchors": {
+        "ring": "rings"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.2
+    },
+    {
+      "id": "L8",
+      "beat": "escalation",
+      "say": "She taps the painted one again, thud, like a sack of rice hitting the floor.",
+      "show": "She taps the painted one again, thud, like a sack of rice hitting the floor.",
+      "anchors": {
+        "sack": "sack"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.9
+    },
+    {
+      "id": "L9",
+      "beat": "hero-calm",
+      "say": "\"A pot that won't ring is keeping a secret,\" she says, \"and I don't sell secrets.\"",
+      "show": "\"A pot that won't ring is keeping a secret,\" she says, \"and I don't sell secrets.\"",
+      "anchors": {
+        "secret": "secret"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L10",
+      "beat": "escalation",
+      "say": "He pays double anyway, and drives off with the pretty one, feeling very clever.",
+      "show": "He pays double anyway, and drives off with the pretty one, feeling very clever.",
+      "anchors": {
+        "drive": "drives"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L11",
+      "beat": "escalation",
+      "say": "Three days later he's back, with an empty pot and a flooded kitchen.",
+      "show": "3 days later he's back, with an empty pot and a flooded kitchen.",
+      "anchors": {
+        "back": "empty"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L12",
+      "beat": "wait",
+      "say": "Wait, how did her knuckle know?",
+      "show": "Wait, how did her knuckle know?",
+      "anchors": {
+        "wait": "Wait"
+      },
+      "estSeconds": 1.6
+    },
+    {
+      "id": "L13",
+      "beat": "explanation",
+      "say": "A good pot is one unbroken wall, so a tap makes the whole pot shiver, and that's the ring.",
+      "show": "A good pot is one unbroken wall, so a tap makes the whole pot shiver, and that's the ring.",
+      "anchors": {
+        "shiver": "shiver"
+      },
+      "sources": [
+        2
+      ],
+      "estSeconds": 5.0
+    },
+    {
+      "id": "L14",
+      "beat": "explanation",
+      "say": "A crack thinner than a hair stops that shiver on the spot, and all that's left is a thud.",
+      "show": "A crack thinner than a hair stops that shiver on the spot, and all that's left is a thud.",
+      "anchors": {
+        "crack": "crack"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "estSeconds": 5.0
+    },
+    {
+      "id": "L15",
+      "beat": "explanation",
+      "say": "Fresh paint hides a crack from your eyes, and your ears catch it anyway.",
+      "show": "Fresh paint hides a crack from your eyes, and your ears catch it anyway.",
+      "anchors": {
+        "paint": "paint"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L16",
+      "beat": "payoff",
+      "say": "She hands him the plain pot, and keeps the double payment, as tuition fees.",
+      "show": "She hands him the plain pot, and keeps the double payment, as tuition fees.",
+      "anchors": {
+        "fees": "tuition"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L17",
+      "beat": "payoff-loop",
+      "say": "And the most beautiful pot still sits there unsold, in the yard of a potter who can barely see.",
+      "show": "And the most beautiful pot still sits there unsold, in the yard of a potter who can barely see.",
+      "anchors": {
+        "loop": "unsold"
+      },
+      "estSeconds": 5.0
+    }
+  ]
+}

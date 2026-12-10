@@ -1,0 +1,189 @@
+{
+  "videoId": "2026-12-10-afternoon-wind",
+  "lang": "en",
+  "lines": [
+    {
+      "id": "L1",
+      "beat": "hook",
+      "say": "Far out at sea, with a dead engine, this old fisherman calmly sits down to eat lunch.",
+      "show": "Far out at sea, with a dead engine, this old fisherman calmly sits down to eat lunch.",
+      "anchors": {
+        "lunch": "lunch"
+      },
+      "estSeconds": 4.5
+    },
+    {
+      "id": "L2",
+      "beat": "setup",
+      "say": "Rewind to dawn, he has a patched sail, and his nephew has a new forty-horsepower engine.",
+      "show": "Rewind to dawn, he has a patched sail, and his nephew has a new 40-horsepower engine.",
+      "anchors": {
+        "engine": "engine"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L3",
+      "beat": "mocker",
+      "say": "The nephew roars past, \"Uncle, your boat runs on patience!\"",
+      "show": "The nephew roars past, \"Uncle, your boat runs on patience!\"",
+      "anchors": {
+        "mock": "roars"
+      },
+      "estSeconds": 2.6
+    },
+    {
+      "id": "L4",
+      "beat": "hero-calm",
+      "say": "The old man just waves, and sails out slowly, like a buffalo crossing a road.",
+      "show": "The old man just waves, and sails out slowly, like a buffalo crossing a road.",
+      "anchors": {
+        "wave": "waves"
+      },
+      "estSeconds": 3.9
+    },
+    {
+      "id": "L5",
+      "beat": "escalation",
+      "say": "By noon, they're both far from shore, and the engine coughs twice and dies.",
+      "show": "By noon, they're both far from shore, and the engine coughs twice and dies.",
+      "anchors": {
+        "die": "coughs"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L6",
+      "beat": "escalation",
+      "say": "The sea goes flat as a steel plate, and the patched sail hangs like wet laundry.",
+      "show": "The sea goes flat as a steel plate, and the patched sail hangs like wet laundry.",
+      "anchors": {
+        "flat": "laundry"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L7",
+      "beat": "escalation",
+      "say": "The old man ties the two boats together, and opens his lunch box.",
+      "show": "The old man ties the two boats together, and opens his lunch box.",
+      "anchors": {
+        "tie": "ties"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L8",
+      "beat": "escalation",
+      "say": "One o'clock, nothing moves, and the nephew starts paddling with a bucket lid.",
+      "show": "1 o'clock, nothing moves, and the nephew starts paddling with a bucket lid.",
+      "anchors": {
+        "row": "paddling"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L9",
+      "beat": "escalation",
+      "say": "Two o'clock, the old man wets a finger, holds it up, and smiles.",
+      "show": "2 o'clock, the old man wets a finger, holds it up, and smiles.",
+      "anchors": {
+        "finger": "finger"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L10",
+      "beat": "escalation",
+      "say": "Then the sail snaps full, and both boats start sliding home.",
+      "show": "Then the sail snaps full, and both boats start sliding home.",
+      "anchors": {
+        "sail": "snaps"
+      },
+      "sources": [
+        3
+      ],
+      "estSeconds": 2.9
+    },
+    {
+      "id": "L11",
+      "beat": "wait",
+      "say": "Wait, did he know that wind was coming?",
+      "show": "Wait, did he know that wind was coming?",
+      "anchors": {
+        "wait": "Wait"
+      },
+      "estSeconds": 2.1
+    },
+    {
+      "id": "L12",
+      "beat": "explanation",
+      "say": "All morning, the sun heats the land much faster than the sea.",
+      "show": "All morning, the sun heats the land much faster than the sea.",
+      "anchors": {
+        "heat": "heats"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.2
+    },
+    {
+      "id": "L13",
+      "beat": "explanation",
+      "say": "Hot air over the land rises, and cooler air from the sea rushes in to fill the gap.",
+      "show": "Hot air over the land rises, and cooler air from the sea rushes in to fill the gap.",
+      "anchors": {
+        "rise": "rises"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 4.7
+    },
+    {
+      "id": "L14",
+      "beat": "explanation",
+      "say": "So on most hot afternoons, the wind turns and blows from sea to shore.",
+      "show": "So on most hot afternoons, the wind turns and blows from sea to shore.",
+      "anchors": {
+        "turn": "turns"
+      },
+      "sources": [
+        1,
+        3
+      ],
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L15",
+      "beat": "payoff",
+      "say": "By sunset, a patched sail tows a forty-horsepower engine onto the beach.",
+      "show": "By sunset, a patched sail tows a 40-horsepower engine onto the beach.",
+      "anchors": {
+        "tow": "tows"
+      },
+      "estSeconds": 3.2
+    },
+    {
+      "id": "L16",
+      "beat": "payoff",
+      "say": "The nephew now carries one extra thing on every trip, a sail.",
+      "show": "The nephew now carries 1 extra thing on every trip, a sail.",
+      "anchors": {
+        "spare": "sail"
+      },
+      "estSeconds": 3.2
+    },
+    {
+      "id": "L17",
+      "beat": "payoff-loop",
+      "say": "And when an engine dies far out at sea, an old fisherman just opens his lunch.",
+      "show": "And when an engine dies far out at sea, an old fisherman just opens his lunch.",
+      "anchors": {
+        "loop": "lunch"
+      },
+      "estSeconds": 4.2
+    }
+  ]
+}

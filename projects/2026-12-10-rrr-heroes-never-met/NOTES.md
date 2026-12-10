@@ -23,3 +23,11 @@
   6. Resolve the channel/style mismatch above.
   7. Before Gate 2, compare shots 1 and 15 with the film's posters so nothing echoes them.
 - The Hindi script waits for English approval. Hindi runs longer, so expect to trim L4 or L9.
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 15 lines, 220 words, hook 14 words, est. 68.8 s at 3.2 words/s. `script.te.json`: 15 lines, 162 words, hook 9 words, est. 70.6 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; the real length comes from the recording and the first Hindi and Telugu builds (`doctrine/hindi.md`, `doctrine/telugu.md`). At these estimates the Hindi runs past the brief's 65 s, so time a read-through first.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems.
+- The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: hedges kept ("बताया जाता है" / "చెబుతారు" in L7, "अंदाज़ा" / "ఊహ" for the British report in L9); the friendship is called the film's invention in L15; deaths are stated in one plain clause (L11, L14). Telugu is 162 words, two over the 160 target.
+- Working titles (from `docs/stories/index.json`): Hindi "RRR के दोनों नायक असल में कभी मिले ही नहीं"; Telugu "RRR హీరోలు నిజ జీవితంలో ఎప్పుడూ కలవలేదు". Add more options at Gate 1.
+- Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.

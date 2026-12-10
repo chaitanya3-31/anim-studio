@@ -23,3 +23,29 @@
   4. Re-open the cotton-milk-statue sources for the milk-bath callback (row 14) when that video passes Gate 1.
   5. Decide whether the workers' pay story (Left out) deserves a separate video.
 - Hindi script waits for English approval.
+
+## 2026-12-10: Hindi and Telugu scripts
+- Wrote `script.hi.json` and `script.te.json` as transcreations of `script.en.json`: same 19 line IDs, beats, sources and anchor names. `brief.json` languages are now en, hi, te. Not approved; Gate 1 is still open.
+- Word counts (house tokenizer): Hindi 220 words, hook 19, about 69 s. Telugu 159 words, hook 11, about 69 s. Both sit at the top of the target range (220 and 160), so any later edit must trade words, not add them.
+- **Pace is unmeasured.** `estSeconds` uses 3.2 words/s for Hindi and 2.3 words/s for Telugu; time a read-through in both languages before Gate 1.
+- Names in their usual spelling: आत्रेयपुरम / ఆత్రేయపురం, कोनसीमा / కోనసీమ, पूतरेकुलु / పూతరేకులు, सर आर्थर कॉटन / సర్ ఆర్థర్ కాటన్. The sweet-maker stays generic ("मिठाई वाली" / "మిఠాయి చేసే ఆవిడ").
+- Hedges carried over: "गाँव वाले कहते हैं" / "ఊరివాళ్లు అంటారు" (L2), "कहते हैं" / "అంటారు" for the legend (L3), "क़रीब" / "దాదాపు" on every count, "जा सकते हैं" / "వెళ్లొచ్చు" (L12). "As thin as paper" stays "काग़ज़ जितनी पतली" / "కాగితమంత పల్చటి", never "thinner than".
+- Changes from the English:
+  - Household words: sheet is "परत" / "రేకు" (the word inside పూతరేకులు), upside-down pot "उल्टा मटका" / "బోర్లించిన కుండ", leftover rice starch "चावल का बचा माँड़" / "మిగిలిన గంజి", rice batter "चावल का घोल" / "బియ్యప్పిండి" (as in దోసె పిండి), dome-shaped "गुंबदनुमा" / "గుమ్మటంలాంటి".
+  - L2: Hindi tightened to "क़रीब तीन सौ साल पुरानी", as the English caption has it; Telugu keeps "ఏళ్లుగా చేస్తున్నామని".
+  - L4: leftovers joke swapped for a luck idiom: "बचे खुचे की ऐसी क़िस्मत कभी नहीं चमकी" / "మిగిలిపోయిన వాటికి ఇంత అదృష్టం ఎప్పుడూ పట్టలేదు". Hindi writes "बचे खुचे" as two words so the `leftovers` anchor is one clean word.
+  - L5: the kid's invented line is "यहाँ काग़ज़ खाते हैं?" / "మీరిక్కడ కాగితం తింటారా?" (still dramatised, as listed above).
+  - L9: "end its career" became "खेल ख़त्म" / "కథ ముగిసిపోయేంత" (game over; the story's over).
+  - L15: Hindi says "जेली", because "जेल" is heard as "jail"; Telugu says "జెల్‌లా". Puddle is "बरसाती गड्ढा" / "నీటి గుంట". The science is unchanged (row 10).
+  - L16: "मोड़ो, बन गया पूतरेकुलु" / "మడిస్తే, అవే పూతరేకులు", with the name as the last word.
+  - L17: spoken "जीआई" / "జీఐ", shown as "GI". Past tense for the dated 2023 event.
+  - L18: "milk-bath statue" is "दूध से नहाती मूर्ति" / "పాలాభిషేకం అందుకునే విగ్రహం" (the word Telugu papers use for it); the group stays unnamed ("कारीगर संघ" / "తయారీదారుల సంఘం", row 13).
+- `show` follows the English caption line by line, including its short forms (L5 quote only, L9, L10–L12, L14, L16, L17 with "14 जून 2023" / "14 జూన్ 2023"); no danda, no closing full stop. Item 1 above (90, 200, 500 rest on PARI only) applies to these captions too.
+- Title options (ending hidden):
+  - हिंदी: आत्रेयपुरम, जहाँ लोग 'काग़ज़' खाते हैं
+  - हिंदी: आत्रेयपुरम की काग़ज़ जैसी मिठाई, जो उल्टे मटके पर बनती है
+  - हिंदी: आत्रेयपुरम: तीन उँगलियाँ और एक उल्टा मटका
+  - తెలుగు: ఆత్రేయపురంలో 'కాగితం' తింటారు
+  - తెలుగు: ఆత్రేయపురం పూతరేకులు: బోర్లించిన కుండ మీద పుట్టే కాగితమంత రేకు
+  - తెలుగు: ఆత్రేయపురం: మూడు వేళ్లు, ఒక బోర్లించిన కుండ
+- Before Gate 1: check L18's wording against the cotton-milk-statue Hindi and Telugu scripts so both videos call the statue the same thing.

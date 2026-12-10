@@ -17,3 +17,11 @@
   4. Open the Sakshi 2021 report (row 2) and the Kurnool district site's mandal list (row 11).
   5. Re-check that "Kurnool's fields" covers every place named: Jonnagiri, Tuggali and Lower Chintalkonda are in Tuggali mandal, Kurnool district.
 - Hindi script waits for English approval (same line IDs).
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 17 lines, 220 words, hook 14 words, est. 68.7 s at 3.2 words/s. `script.te.json`: 17 lines, 160 words, hook 9 words, est. 69.2 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; the real length comes from the recording and the first Hindi and Telugu builds (`doctrine/hindi.md`, `doctrine/telugu.md`). At these estimates the Hindi runs past the brief's 65 s, so time a read-through first.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems.
+- The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. No get-rich or gambling wording in either language (checked).
+- Working titles (from `docs/stories/index.json`): Hindi "बारिश होते ही जहाँ लोग हीरे ढूँढ़ने आते हैं"; Telugu "వాన పడితే జనం వజ్రాలు వెతికే పొలం". Add more options at Gate 1.
+- Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.

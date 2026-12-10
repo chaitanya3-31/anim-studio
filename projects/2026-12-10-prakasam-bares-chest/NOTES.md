@@ -24,3 +24,11 @@
   5. Resolve the channel/style mismatch above.
   6. Optional: a second site for the ₹2 saree story (Left out), which would make a stronger setup number than "eleven".
 - The Hindi script waits for English approval. Hindi runs longer: trim L7 or L9 first, and recheck that the Wait still lands after 60%.
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 18 lines, 220 words, hook 15 words, est. 68.8 s at 3.2 words/s. `script.te.json`: 18 lines, 162 words, hook 11 words, est. 70.2 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; the real length comes from the recording and the first Hindi and Telugu builds (`doctrine/hindi.md`, `doctrine/telugu.md`). At these estimates the Hindi runs past the brief's 65 s, so time a read-through first.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems.
+- The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: the firing stays "ख़बरों के मुताबिक़" / "వార్తల ప్రకారం" (L13); the young man is not named; no partisan wording. Telugu is 162 words, two over the 160 target.
+- Working titles (from `docs/stories/index.json`): Hindi "बंदूक़ों के सामने सीना खोल देने वाला आदमी"; Telugu "తుపాకుల ముందు ఛాతీ చూపిన మనిషి". Add more options at Gate 1.
+- Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.

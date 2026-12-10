@@ -1,0 +1,189 @@
+{
+  "videoId": "2026-12-10-mud-fridge",
+  "lang": "en",
+  "lines": [
+    {
+      "id": "L1",
+      "beat": "hook",
+      "say": "In forty-five-degree heat, a schoolgirl builds a fridge out of mud, and it needs no electricity.",
+      "show": "In 45-degree heat, a schoolgirl builds a fridge out of mud, and it needs no electricity.",
+      "anchors": {
+        "fridge": "mud"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L2",
+      "beat": "setup",
+      "say": "It's May in a dry Rayalaseema village, and her mother sells tomatoes from a pushcart.",
+      "show": "It's May in a dry Rayalaseema village, and her mother sells tomatoes from a pushcart.",
+      "anchors": {
+        "cart": "pushcart"
+      },
+      "estSeconds": 3.9
+    },
+    {
+      "id": "L3",
+      "beat": "setup",
+      "say": "By evening, one basket in three has gone soft, and soft tomatoes only sell to goats.",
+      "show": "By evening, 1 basket in 3 has gone soft, and soft tomatoes only sell to goats.",
+      "anchors": {
+        "goats": "goats"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L4",
+      "beat": "mocker",
+      "say": "The shop owner pats his humming fridge, \"No fridge, no business, little one.\"",
+      "show": "The shop owner pats his humming fridge, \"No fridge, no business, little one.\"",
+      "anchors": {
+        "mock": "humming"
+      },
+      "estSeconds": 3.4
+    },
+    {
+      "id": "L5",
+      "beat": "hero-calm",
+      "say": "Gowri says nothing, and spends her pocket money on two clay pots.",
+      "show": "Gowri says nothing, and spends her pocket money on 2 clay pots.",
+      "anchors": {
+        "pots": "pots"
+      },
+      "estSeconds": 3.2
+    },
+    {
+      "id": "L6",
+      "beat": "escalation",
+      "say": "She sits the small pot inside the big one, and packs wet sand in between.",
+      "show": "She sits the small pot inside the big one, and packs wet sand in between.",
+      "anchors": {
+        "sand": "sand"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 3.9
+    },
+    {
+      "id": "L7",
+      "beat": "escalation",
+      "say": "Tomatoes go in, a wet cloth goes on top, and it all sits in the shade where the wind blows.",
+      "show": "Tomatoes go in, a wet cloth goes on top, and it all sits in the shade where the wind blows.",
+      "anchors": {
+        "cloth": "cloth"
+      },
+      "sources": [
+        1
+      ],
+      "estSeconds": 5.3
+    },
+    {
+      "id": "L8",
+      "beat": "escalation",
+      "say": "The street watches it like a magic trick performed by a very slow magician.",
+      "show": "The street watches it like a magic trick performed by a very slow magician.",
+      "anchors": {
+        "watch": "magician"
+      },
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L9",
+      "beat": "escalation",
+      "say": "Day three, the cart's leftover tomatoes are mush, and the pot's tomatoes are firm.",
+      "show": "Day 3, the cart's leftover tomatoes are mush, and the pot's tomatoes are firm.",
+      "anchors": {
+        "day3": "three"
+      },
+      "sources": [
+        4
+      ],
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L10",
+      "beat": "escalation",
+      "say": "Day six, still firm.",
+      "show": "Day 6, still firm.",
+      "anchors": {
+        "day6": "six"
+      },
+      "sources": [
+        4
+      ],
+      "estSeconds": 1.1
+    },
+    {
+      "id": "L11",
+      "beat": "escalation",
+      "say": "The shop owner sneaks a hand into the pot, and it comes out cool.",
+      "show": "The shop owner sneaks a hand into the pot, and it comes out cool.",
+      "anchors": {
+        "cool": "cool"
+      },
+      "sources": [
+        3
+      ],
+      "estSeconds": 3.7
+    },
+    {
+      "id": "L12",
+      "beat": "wait",
+      "say": "Wait, how does mud make cold?",
+      "show": "Wait, how does mud make cold?",
+      "anchors": {
+        "wait": "Wait"
+      },
+      "estSeconds": 1.6
+    },
+    {
+      "id": "L13",
+      "beat": "explanation",
+      "say": "Water creeps through the outer pot and dries in the hot wind, and drying carries heat away, the way sweat cools your skin.",
+      "show": "Water creeps through the outer pot and dries in the hot wind, and drying carries heat away, the way sweat cools your skin.",
+      "anchors": {
+        "seep": "creeps",
+        "sweat": "sweat"
+      },
+      "sources": [
+        1,
+        5
+      ],
+      "estSeconds": 6.1
+    },
+    {
+      "id": "L14",
+      "beat": "explanation",
+      "say": "The drier the air, the faster it dries, so the same summer that rots tomatoes also runs this fridge.",
+      "show": "The drier the air, the faster it dries, so the same summer that rots tomatoes also runs this fridge.",
+      "anchors": {
+        "dry": "drier"
+      },
+      "sources": [
+        2
+      ],
+      "estSeconds": 5.0
+    },
+    {
+      "id": "L15",
+      "beat": "payoff",
+      "say": "Soon every cart on the street carries two pots, and the goats go on a diet.",
+      "show": "Soon every cart on the street carries 2 pots, and the goats go on a diet.",
+      "anchors": {
+        "street": "street"
+      },
+      "estSeconds": 4.2
+    },
+    {
+      "id": "L16",
+      "beat": "payoff-loop",
+      "say": "And the shop owner still pays for his fridge, while hers runs on mud, in forty-five-degree heat.",
+      "show": "And the shop owner still pays for his fridge, while hers runs on mud, in 45-degree heat.",
+      "anchors": {
+        "loop": "mud"
+      },
+      "estSeconds": 4.5
+    }
+  ]
+}

@@ -4,10 +4,21 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "Kurnool's monsoon diamond hunt, told from the side of a field owner: every rain brings crowds staring at the ground, the rain only uncovers what the soil already holds, and the finds people hear about usually come from someone working the land",
-  "languages": ["en", "hi"],
+  "languages": [
+    "en",
+    "hi",
+    "te"
+  ],
   "leadLanguage": "en",
-  "aspects": ["9:16"],
-  "targetSeconds": [55, 65],
-  "voice": { "source": "own" },
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    65
+  ],
+  "voice": {
+    "source": "own"
+  },
   "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #3 (pitched for stories-shorts + india-history-hi; the Hindi re-voice can go to india-history-hi). Luck, work and the land, never a money tip: no prices on screen or in the voice. Shares the diamond belt with #2 (2026-12-10-regent-diamond) and #4 (2026-12-10-kohinoor-mines-underwater); each stands alone, with no shared lines or beats."
 }

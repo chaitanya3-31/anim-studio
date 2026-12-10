@@ -10,8 +10,8 @@
     "format": { "type": "string" },
     "style": { "type": "string" },
     "topic": { "type": "string" },
-    "languages": { "type": "array", "items": { "enum": ["en", "hi"] }, "minItems": 1 },
-    "leadLanguage": { "enum": ["en", "hi"] },
+    "languages": { "type": "array", "items": { "enum": ["en", "hi", "te"] }, "minItems": 1 },
+    "leadLanguage": { "enum": ["en", "hi", "te"] },
     "aspects": { "type": "array", "items": { "enum": ["9:16", "16:9"] }, "minItems": 1 },
     "targetSeconds": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
     "voice": {

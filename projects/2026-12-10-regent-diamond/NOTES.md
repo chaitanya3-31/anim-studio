@@ -16,3 +16,23 @@
   4. Open Britannica's Regent page (blocked to WebFetch; try a browser) for 410 ct and the 1717 sale.
   5. Confirm the loan dates 1797–1801 and the 1801 sword setting from a non-Wikipedia source (row 8).
 - Hindi script waits for English approval (same line IDs).
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 16 lines, 220 words, hook 15 words, est. 68.7 s at 3.2 words/s. `script.te.json`: 16 lines, 160 words, hook 9 words, est. 69.5 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; both estimates run past the 65 s target, so check the real length on the recording before cutting anything.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems. Not approved; Gate 1 still waits on the English.
+- Changed from the English:
+  - Tense: simple past instead of the English present, and years stated bare ("सत्रह सौ सत्रह, …"), to fit eight dates and weights into the word budget.
+  - L3 passport joke kept: "इतना बड़ा कंकड़, कि पासपोर्ट बनवाना पड़े" / "ఇంత పెద్ద గులకరాయికి పాస్‌పోర్టు తీయాల్సిందే".
+  - L6 "one very careful walk" uses each language's own idiom for treading carefully: "एक-एक क़दम फूँक-फूँककर" / "ప్రతి అడుగూ ఆచితూచి".
+  - L4 Hindi ends on a clipped "और ग़ायब"; Telugu "నమ్మాడు, మాయమయ్యాడు". Nothing violent is said, as in English.
+  - L7 "royal buyer" → "शाही ख़रीदार" / "రాజకుటుంబాల్లో ఎవరిని అడిగినా" (royal families, since not every buyer was a king). Still a paraphrase, not a quote.
+  - L8 "sparkling at nobody" → "अकेले-अकेले चमकता हुआ" / "ఎవరూ చూడకున్నా మెరుస్తూ".
+  - L9 "takes his title" → "उसका ओहदा इसका नाम बन गया" / "ఆయన హోదానే దీని పేరైంది".
+  - L11 "security for war loans" → "जंग के क़र्ज़ों के बदले गिरवी" / "యుద్ధ అప్పులకు తాకట్టుగా".
+  - L13 keeps "फ़्लैशबैक" / "ఫ్లాష్‌బ్యాక్", a film word both audiences use.
+  - L14 Telugu says "లూవ్రే మ్యూజియం" (a gloss of the name, not a new fact); Hindi says "लूव्र" alone to stay inside the word budget. On screen 140.64 कैरेट / క్యారెట్లు, as the English `show`.
+  - Hedges: "legend says" → "कहते हैं" / "అంటారు" (L1, L16); "the story goes" → "क़िस्सा है कि" / "కథనం ప్రకారం" (L4); "reportedly" → "ख़बरों के मुताबिक़" / "వార్తల ప్రకారం" (L5); "accounts say" → "बताया जाता है" / "చెబుతారు" (L10); "around 1698" → "क़रीब" / "దాదాపు" (L2). Andhra and the Krishna valley are named; Golconda is not.
+- Hindi title options: 1. "टाँग के ज़ख़्म में छिपा हीरा" 2. "नेपोलियन की तलवार का हीरा आंध्र से कैसे पहुँचा?" 3. "आंध्र का 410 कैरेट का हीरा, जो जूते की एड़ी में लंदन गया"
+- Telugu title options: 1. "కాలి గాయంలో దాక్కున్న వజ్రం" 2. "నెపోలియన్ కత్తిలో మెరిసిన ఆంధ్ర వజ్రం" 3. "బూటు మడమలో లండన్ చేరిన కృష్ణా లోయ వజ్రం"
+- To hear aloud before recording: L5 in both languages, where "ख़बरों के मुताबिक़" / "వార్తల ప్రకారం" (the house wording for "reportedly") sounds like today's news for a 1702 event; "बताते हैं कि" / "అని చెబుతారు" would sit better if the hedge list allows it. Also Hindi L4's clipped "और ग़ायब".

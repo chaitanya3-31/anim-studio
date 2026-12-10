@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-10-potter-ear",
+  "channel": "stories-shorts",
+  "format": "short-story-60s",
+  "style": "lacquer-toy-3d",
+  "topic": "Original fable: a potter who can barely see refuses to sell her prettiest pot because it doesn't ring when tapped (sound test for hairline cracks)",
+  "languages": [
+    "te",
+    "hi",
+    "en"
+  ],
+  "leadLanguage": "te",
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    70
+  ],
+  "voice": {
+    "source": "own"
+  },
+  "notes": "ORIGINAL FICTION (a fable written for this channel, not a true story); the science in the explanation beat is real and listed in sources.md. Label it as a story on screen and in the description. Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion."
+}

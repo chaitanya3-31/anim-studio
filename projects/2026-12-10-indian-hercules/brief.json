@@ -4,10 +4,21 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "Kodi Rammurthy Naidu, the Andhra strongman called the 'Indian Hercules'",
-  "languages": ["en", "hi"],
+  "languages": [
+    "en",
+    "hi",
+    "te"
+  ],
   "leadLanguage": "en",
-  "aspects": ["9:16"],
-  "targetSeconds": [55, 65],
-  "voice": { "source": "own" },
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    65
+  ],
+  "voice": {
+    "source": "own"
+  },
   "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #9."
 }

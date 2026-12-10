@@ -22,3 +22,26 @@
   4. Open the Boeing 747-8 length page (row 4) or keep the comparison as yovizag's.
   5. Check the museum's current opening days before keeping "people still queue" as a daily claim (Incredible India lists it closed on Mondays; the line doesn't say "every day").
 - Hindi script waits for English approval.
+
+## 2026-12-10: Hindi and Telugu scripts
+- Wrote `script.hi.json` (220 words, hook 16) and `script.te.json` (160 words, hook 12). Same line IDs, beats, sources and anchor names as the English draft; `check_lang.py` prints 0 problems. Both sit at the top of their word range. They follow the unapproved English draft: if Gate 1 changes the English, both change with it.
+- **Pace is unmeasured.** `estSeconds` is only words ÷ 3.2 (Hindi) and words ÷ 2.3 (Telugu), about 69 s; measure on the first Hindi and Telugu voice takes.
+- Transcreated, not translated. What changed from the English (no fact, number or hedge changed):
+  - "rush-hour train" → "ऑफ़िस टाइम की लोकल" (Hindi) and "రద్దీ సిటీ బస్సు" (Telugu, a crowded city bus): the crush each audience knows.
+  - "prowls the sea" → "समंदर नापती है" / "సముద్రంలో తిరిగింది"; "scrap dealer" → "कबाड़ी" / "స్క్రాప్ వ్యాపారి"; "That's a lot of pressure cookers" → "ढेरों प्रेशर कुकर बनेंगे!" / "బోలెడు ప్రెషర్ కుక్కర్లు అవుతాయి!" (still a dramatised line).
+  - "concrete bed" → "कंक्रीट के बिस्तर पर लेट जाती है" / "కాంక్రీట్ పరుపు మీద సెటిలైంది"; "quite a price for one parking spot" → "एक पार्किंग का महँगा सौदा" / "ఒక్క పార్కింగ్ కోసం కాస్త ఎక్కువే".
+  - "Weeks pass, then months" → Telugu "వారాలు గడిచాయి, నెలలు గడిచాయి"; "compressed air" → "प्रेशर वाली हवा" / "కంప్రెస్డ్ గాలి కొడుతుంది" (the tyre-pump verb); the whale burp stays.
+  - "city beach in Vizag" → "विशाखापट्टनम शहर के समंदर किनारे" (in Hindi "बीच" also means "middle", so the beach is "समंदर किनारे"; "आरके बीच" stays as a name) / "విశాఖపట్నం సిటీ బీచ్ మీద". The full city name is used in place of "Vizag".
+  - The hedge is exact: "बताया जाता है, दक्षिण एशिया का पहला" / "దక్షిణాసియాలోనే మొదటిదని చెబుతారు". "क़रीब साढ़े पाँच करोड़" / "దాదాపు ఐదున్నర కోట్ల" keeps "about".
+  - "fin" and "vents" stay as "फ़िन", "वेंट" / "ఫిన్", "వెంట్లు": the picture has to carry them.
+  - Telugu tells the history in the past tense; Hindi keeps the English present tense. Telugu says "సబ్‌మెరైన్" (what people say in Vizag), not the bookish "జలాంతర్గామి".
+- "సబ్‌మెరైన్" and "యూనియన్‌లోని" carry a zero-width non-joiner (U+200C); "సబ్‌మెరైన్" is also the `sub` anchor in L1. The aligner must normalise it the same way on both sides.
+- Title options, Hindi:
+  1. विशाखापट्टनम के समंदर किनारे पनडुब्बी क्यों खड़ी है?
+  2. रिटायर हुई पनडुब्बी, जो कबाड़ बनने से बच गई
+  3. 18 महीने और क़रीब ₹5.5 करोड़ की 'पार्किंग': विशाखापट्टनम की पनडुब्बी
+- Title options, Telugu:
+  1. విశాఖపట్నం బీచ్ మీద సబ్‌మెరైన్ ఎందుకుంది?
+  2. రిటైరైన సబ్‌మెరైన్ తుక్కు కాకుండా ఎలా తప్పించుకుంది?
+  3. 18 నెలలు, దాదాపు ₹5.5 కోట్లు: విశాఖపట్నం బీచ్ మీద ఒక 'పార్కింగ్'
+- Not done here: `scripts/reading_copy.py` was not re-run, so the reading copies in `docs/stories/` don't include these scripts yet.

@@ -23,3 +23,11 @@
   5. Try to find a scan or archive copy of the April 1950 *Argosy* article for the L15 quote (row 15).
   6. Update the stories-shorts channel card to allow `lacquer-toy-3d`.
 - The Hindi script waits for English approval (same line IDs). Hindi runs longer: L5 is the longest line and the first to trim.
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 16 lines, 220 words, hook 17 words, est. 68.7 s at 3.2 words/s. `script.te.json`: 16 lines, 160 words, hook 10 words, est. 69.5 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; the real length comes from the recording and the first Hindi and Telugu builds (`doctrine/hindi.md`, `doctrine/telugu.md`). At these estimates the Hindi runs past the brief's 65 s, so time a read-through first.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems.
+- The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: L5 keeps the muscle-energy and ATP wording (never "discovered ATP"); L15 translates the 1950 magazine line faithfully. Decide at Gate 1 whether its caption shows the translation or the English original.
+- Working titles (from `docs/stories/index.json`): Hindi "रात को अस्पताल में काम, दिन में हार्वर्ड"; Telugu "రాత్రి ఆసుపత్రిలో పని, పగలు హార్వర్డ్‌లో చదువు". Add more options at Gate 1.
+- Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.

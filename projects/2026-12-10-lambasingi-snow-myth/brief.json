@@ -4,7 +4,7 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "Does it snow in Andhra? A hopeful tourist in Lambasingi (ASR district) wakes to frost on the grass and learns why clear, still nights freeze the grass",
-  "languages": ["en", "hi"],
+  "languages": ["en", "hi", "te"],
   "leadLanguage": "hi",
   "aspects": ["9:16"],
   "targetSeconds": [55, 65],

@@ -12,6 +12,7 @@ Start every video with the `make-video` skill. Each pipeline step has its own sk
 - **Numbers, not adjectives.** Camera, motion, pace and mix targets come from `doctrine/defaults.md` and the style card.
 - **Facts.** Every claim and every on-screen number is in `sources.md` with a source that was actually opened (`doctrine/policy.md`).
 - **Hindi is a first-class language.** Follow `doctrine/hindi.md` for alignment, captions, fonts and numbers.
+- **Telugu is the third language**, for Andhra-set stories. Follow `doctrine/telugu.md`; where it is silent, `doctrine/hindi.md` applies.
 - **Speed.** 1080p is the default output. Make stills and half-size previews before any full render (`doctrine/render.md`).
 
 ## Ask first

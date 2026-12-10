@@ -4,10 +4,21 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "The Kollur diggings on the Krishna, believed source of the Koh-i-Noor and the Hope: once worked by tens of thousands, credited to Golconda, now under the Pulichintala reservoir, with a 2024 study suggesting the diamonds rode an ancient river from Wajrakarur",
-  "languages": ["en", "hi"],
+  "languages": [
+    "en",
+    "hi",
+    "te"
+  ],
   "leadLanguage": "en",
-  "aspects": ["9:16"],
-  "targetSeconds": [55, 65],
-  "voice": { "source": "own" },
+  "aspects": [
+    "9:16"
+  ],
+  "targetSeconds": [
+    55,
+    65
+  ],
+  "voice": {
+    "source": "own"
+  },
   "notes": "Built in Blender via Blender MCP (lacquer-toy-3d), assembled in Remotion. Source: docs/pitches/andhra-pradesh.md #4 (pitched for world-maps-en · short-map-40s; written here as a 60 s story in the toy style, with no maps). Shares the diamond belt with #2 (2026-12-10-regent-diamond) and #3 (2026-12-10-kurnool-diamond-hunt); each stands alone, with no shared lines or beats."
 }

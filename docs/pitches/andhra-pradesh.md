@@ -140,6 +140,8 @@ Before Gate 1, each video's `sources.md` must open its sources and add a second 
 ## Scripts (drafted 2026-12-10, Gate 1 not passed)
 All 20 are written as `short-story-60s` stories in the `lacquer-toy-3d` Blender style. Each folder under `projects/2026-12-10-<slug>/` has `script.en.json`, `sources.md`, `blender-plan.md`, `brief.json` and `NOTES.md`; NOTES lists the open fact checks.
 
+**Hindi and Telugu (added 2026-12-10):** every story also has `script.hi.json` and `script.te.json` (transcreated, same facts and hedges). Five original fables with real science sit beside them: `mud-fridge`, `lightning-count`, `potter-ear`, `well-pebble`, `afternoon-wind` (always labelled as stories). Reading copies for recording: `docs/stories/andhra-stories.te.md` and `docs/stories/andhra-stories.hi.md`, rebuilt by `python scripts/reading_copy.py`.
+
 | # | Folder slug | # | Folder slug |
 |---|---|---|---|
 | 1 | ongole-to-brazil | 11 | toba-ash-jwalapuram |

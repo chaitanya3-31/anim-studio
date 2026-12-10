@@ -5,7 +5,7 @@ Status: draft | active
 ## Audience
 - Who: <country/region, age, interests>
 - Platform focus: Shorts / long-form / both
-- Languages: en | hi | both (which one leads)
+- Languages: en | hi | te | several (which one leads)
 
 ## Promise
 One sentence: what every video on this channel gives the viewer.

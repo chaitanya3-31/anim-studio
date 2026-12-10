@@ -5,7 +5,7 @@ Status: draft. Name, voice and character design to be decided.
 ## Audience
 - Who: global and Indian Shorts viewers who like weird true stories with a twist.
 - Platform focus: Shorts and Reels.
-- Languages: en first; hi re-voice for India-set stories.
+- Languages: en first; hi re-voice for India-set stories; te for Andhra-set stories (`doctrine/telugu.md`).
 
 ## Promise
 A true story you've never heard, told in under a minute, with a twist you didn't see coming.

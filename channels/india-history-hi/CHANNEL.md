@@ -5,7 +5,7 @@ Status: draft. Name and voice to be decided.
 ## Audience
 - Who: Hindi-speaking Indian viewers, 16–40, curious about untold Indian history, geography and how things work in India.
 - Platform focus: Shorts and Reels first; long-form once a few Shorts land.
-- Languages: hi (lead), with an English re-voice when a video travels well.
+- Languages: hi (lead), with an English re-voice when a video travels well; te for Andhra-set stories (`doctrine/telugu.md`).
 
 ## Promise
 अनसुनी भारतीय कहानियाँ, नक्शों और सबूतों के साथ (untold Indian stories, with maps and evidence).

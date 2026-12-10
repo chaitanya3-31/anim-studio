@@ -22,3 +22,25 @@
   4. Confirm Uppada's current district (Kakinada district after the 2022 reorganisation?) before any on-screen district name; the script only says "near Kakinada".
   5. Get a coastal-science source for the refraction mechanism beyond the PARI quote and the 1992 CWPRS summary (row 8).
 - Hindi script waits for English approval.
+
+## 2026-12-10: Hindi and Telugu scripts
+- Wrote `script.hi.json` (220 words, hook 16) and `script.te.json` (160 words, hook 11). Same line IDs, beats, sources and anchor names as the English draft; `check_lang.py` prints 0 problems. Both sit at the top of their word range because this script has eight spoken numbers, and each costs three or four words. They follow the unapproved English draft: if Gate 1 changes the English, both change with it.
+- **Pace is unmeasured.** `estSeconds` is only words ÷ 3.2 (Hindi) and words ÷ 2.3 (Telugu), about 69 s; measure on the first Hindi and Telugu voice takes.
+- Tone kept warm and serious. L8–L12 (the cyclones, the three houses, the 26 m year) carry no joke in either language, and no line blames an official, a party or a project.
+- Transcreated, not translated. What changed from the English (no fact, number or hedge changed):
+  - "sand sausages" → "रेत भरे विशाल तकिये" / "ఇసుక నింపిన భారీ దిండ్లు" (giant sand-filled pillows): sausages don't travel. The anchor is still named `sausages`; the caption keeps the real word, "जियोट्यूब" / "జియోట్యూబ్".
+  - "biting harder" → Telugu "ఎందుకింత గట్టిగా కోస్తోంది" ("కోత" is the everyday Telugu word for coastal erosion); Hindi "ज़्यादा क्यों काट रहा है".
+  - The postman stays ("डाकिये की तरह" / "పోస్టుమ్యాన్ లాగా"); "the post" → "डाक" / "ఉత్తరాలు".
+  - "sediment" → "रेत-मिट्टी" / "ఒండ్రుమట్టి"; "sand spit" → "रेतीली पट्टी" / "ఇసుక మేట"; "cyclones" → "चक्रवात" / "తుఫాన్లు".
+  - "1.23" is spoken "एक पॉइंट दो तीन" / "ఒకటి పాయింట్ రెండు మూడు"; "2016 and 2019" as "दो हज़ार सोलह और उन्नीस" / "రెండు వేల పదహారు, పంతొమ్మిది"; "2017 to 18" as "दो हज़ार सत्रह-अठारह" / "రెండు వేల పదిహేడు పద్దెనిమిదిలో".
+  - Every attribution carried over: "राज्य की एक स्टडी कहती है … औसतन क़रीब" / "ఒక రాష్ట్ర అధ్యయనం ప్రకారం … సగటున దాదాపు"; "वैज्ञानिक कहते हैं" / "శాస్త్రవేత్తలు చెబుతున్నారు"; "ख़बरों के मुताबिक़ क़रीब" / "వార్తల ప్రకారం దాదాపు"; "लोग बताते हैं" / "ఊరివాళ్లు చెబుతారు". The captions use the same attribution as the spoken line ("वैज्ञानिक" / "శాస్త్రవేత్తలు"), where the English caption says "researchers".
+  - The hook speaks to the viewer: "सोचो … तुम्हारे पास" / "ఊహించండి … మీ దగ్గరే". Telugu tells the dated events (2010, the cyclones, the houses) in the past tense; Hindi keeps the English present tense.
+- Title options, Hindi:
+  1. उप्पाडा: वो गाँव, जिसके घर समंदर में खड़े हैं
+  2. उप्पाडा में समंदर इतना ज़ोर से क्यों काट रहा है?
+  3. घर समंदर में, चाबी अब भी हाथ में: उप्पाडा
+- Title options, Telugu:
+  1. ఉప్పాడ: ఇళ్లు సముద్రంలో, తాళం చెవులు చేతిలో
+  2. ఉప్పాడ తీరాన్ని సముద్రం ఎందుకింత గట్టిగా కోస్తోంది?
+  3. ఉప్పాడలో సముద్రం ముందుకొస్తోంది, కారణం గోదావరిలో ఉందా?
+- Not done here: `scripts/reading_copy.py` was not re-run, so the reading copies in `docs/stories/` don't include these scripts yet.

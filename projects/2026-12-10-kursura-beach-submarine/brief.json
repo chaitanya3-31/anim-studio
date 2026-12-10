@@ -4,7 +4,7 @@
   "format": "short-story-60s",
   "style": "lacquer-toy-3d",
   "topic": "INS Kursura: a Soviet-built submarine that served India for 31 years, escaped the scrapyard and now sits on RK Beach, Visakhapatnam, as a museum",
-  "languages": ["en", "hi"],
+  "languages": ["en", "hi", "te"],
   "leadLanguage": "en",
   "aspects": ["9:16"],
   "targetSeconds": [55, 65],

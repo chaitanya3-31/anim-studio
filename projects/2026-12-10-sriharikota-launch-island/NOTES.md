@@ -18,3 +18,35 @@
   3. Re-check the "about 1,600 km/h" calculation (row 11) against a launch-physics source that gives a latitude formula.
   4. Confirm the format change (short-explainer → short-story) and the channel (india-history-hi, Hindi lead) with the user.
 - Hindi script waits for English approval (same line IDs). Measure its length: Hindi usually runs longer, so trim L8 or L13 first if needed.
+
+## 2026-12-10: Hindi and Telugu scripts
+- Wrote `script.hi.json` (17 lines, **220 words**, hook 14 words, est. 68.9 s) and `script.te.json` (17 lines, **160 words**, hook 10 words, est. 69.4 s). Both sit at the top of their word targets (Hindi 170–220, Telugu 115–160). `check_lang.py`: 0 problems. `brief.json` languages are now en, hi, te.
+- Written before Gate 1 on the English. If the English changes at Gate 1, these change with it (same line IDs, beats, sources and anchor names).
+- **The pace is unmeasured.** The seconds are words ÷ 3.2 (Hindi) and words ÷ 2.3 (Telugu), not timed against a voice. Measure on the first recorded read.
+- Transcreated, not translated. What changed from the English:
+  - "Skinny island" (L1, L11) → "दुबला-पतला टापू" / "బక్కపలచని దీవి", the words used for a skinny person.
+  - L2: "need a launch site, so they pore over maps" is one clause (the scientists comb maps for a launch site) to save words.
+  - L3: "lagoon" → "झील" / "సరస్సు". The lagoon is Pulicat Lake, a "lake" in both languages; neither has an everyday word for lagoon.
+  - L4: "दिक़्क़त बस एक" / "ఒకటే చిక్కు".
+  - L7: Hindi says "किनारे" (the shore) for the beach. The leader is "लीडर" / "లీడర్".
+  - L8: the house-hunters joke is kept: "जैसे घर ख़रीदने निकले घबराए लोग" / "ఇల్లు కొనేముందు కంగారుపడేవాళ్లలా".
+  - L9: "gets the job" → "टापू की नौकरी पक्की" / "దీవికి ఉద్యోగం ఖాయం".
+  - L10: "living room" → "आपके कमरे में" (your room) / "మీ హాల్లో" (the hall, which is what a living room is called). A joke only, no number.
+  - L11: "why go through all that" → the Hindi idiom "इतने पापड़ क्यों बेले?" / "ఇన్ని తిప్పలెందుకు?".
+  - L13: the bus-and-ball picture is kept. The Hindi is clipped to "तो यह रफ़्तार मुफ़्त" (the earlier note said to trim L8 or L13 first).
+  - L14: "splashes down far from anyone's roof" → "छपाक, किसी की छत से कोसों दूर" / "నీళ్లలో బుడుంగ్" (splash sound words; బుడుంగ్ matches the well-pebble script).
+  - L15–L16: "मंगल को रवाना" / "चाँद को रवाना" as a repeated headline phrase; Telugu uses "చందమామ" for the Moon.
+  - L17: Telugu says the trolley before the island (the natural order). Anchors are by name, so each still lands on its own word.
+- Nothing is added about people who lived on the island or any relocation. Nothing says which way Mangalyaan or Chandrayaan-3 flew. The place is "आंध्र" / "ఆంధ్ర" only, as in the English.
+- L12 "about 1,600 km/h" is "क़रीब सोलह सौ किलोमीटर प्रति घंटा" / "గంటకు దాదాపు పదహారు వందల కిలోమీటర్ల వేగంతో"; the `speed` anchor sits on "सौ" / "వందల" (English: "hundred").
+- "Chandrayaan-three" is "चंद्रयान-तीन" / "చంద్రయాన్-మూడు", hyphenated into one word like the English, so the `moon` anchor in L1 is the whole hyphenated word.
+- `show` mirrors the English `show` line by line (the dates on L10, L15 and L16; L8 without the simile), with digits, no danda and no closing full stop.
+- Lines to listen to: Hindi L8 (20 words, the longest); Hindi L13 (verbless middle); Telugu L7 ("పోటు" for the tide coming in may be less familiar inland); Telugu L8 (14 words).
+- Title options, Hindi:
+  1. चंद्रयान और मंगलयान एक ही टापू से क्यों उड़े?
+  2. जिस टापू पर एक सड़क तक नहीं थी, वहाँ से भारत के रॉकेट क्यों उड़ते हैं?
+  3. श्रीहरिकोटा ही क्यों? चावल के दाने जैसे टापू का राज़
+- Title options, Telugu:
+  1. చంద్రయాన్, మంగళయాన్ రెండూ ఒకే దీవి నుంచి ఎందుకు ఎగిరాయి?
+  2. రోడ్డే లేని దీవిని రాకెట్ల కోసం ఎందుకు ఎంచుకున్నారు?
+  3. శ్రీహరికోటే ఎందుకు? బియ్యపు గింజలాంటి దీవి కథ

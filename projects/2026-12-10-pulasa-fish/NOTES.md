@@ -21,3 +21,24 @@
   3. Open the Hans India "industrial effluents" article (row 8 is only a search excerpt for it).
   4. Check the mangalsutra saying with a Telugu speaker for the exact wording and tone before the Hindi version.
 - Hindi script waits for English approval.
+
+## 2026-12-10: Hindi and Telugu scripts
+- Wrote `script.hi.json` (219 words, hook 19) and `script.te.json` (156 words, hook 13). Same line IDs, beats, sources and anchor names as the English draft; `check_lang.py` prints 0 problems. They follow the unapproved English draft: if Gate 1 changes the English, both change with it.
+- **Pace is unmeasured.** `estSeconds` is only words ÷ 3.2 (Hindi) and words ÷ 2.3 (Telugu), about 68 s; measure on the first Hindi and Telugu voice takes.
+- Transcreated, not translated. What changed from the English (no fact, number or hedge changed):
+  - The crab's "Wrong way" → "अरे, रॉन्ग साइड!" / "ఏయ్, రాంగ్ రూట్!", the traffic phrases people really shout. Still a dramatised line (L5).
+  - "late for her own wedding" → "अपनी ही शादी का मुहूर्त निकल रहा हो" / "తన పెళ్లి ముహూర్తం మించిపోతున్నట్టు" (the muhurat is slipping away): the same joke, said the native way.
+  - "nursery" → "पालना" / "ఉయ్యాల" (cradle); "hundreds of thousands" → "लाखों" / "లక్షల్లో"; "brown with mud" → "मटमैला" / "బురద రంగులోకి"; "the nets are already waiting" → "घात लगाए बैठे हैं" / "కాచుకుని ఉన్నాయి"; "people swear" → "लोग क़सम खाते हैं" / "జనం ఒట్టేసి చెబుతారు".
+  - Hedges kept: "क़रीब … तक में बिक सकती है" / "దాదాపు … దాకా పలకొచ్చు" (a reported high, not a usual price); "यहाँ के लोग बताते हैं" / "ఇక్కడివాళ్లు చెబుతారు" for the Ilasa → Pulasa name; "क़रीब बारह घंटे" / "దాదాపు పన్నెండు గంటల".
+  - Yanam stays "आंध्र के अंदर पुडुचेरी का छोटा-सा टुकड़ा" / "ఆంధ్రా మధ్యలో ఉన్న చిన్న పుదుచ్చేరి ముక్క".
+  - The saying (L14): Telugu uses the wording in `sources.md` row 12, "పుస్తెలు తాకట్టు పెట్టైనా పులస తినాలి"; Hindi gives its meaning with "मंगलसूत्र गिरवी". Row 12's second source quotes a "selling" version, so open item 4 above (check the exact wording with a Telugu speaker) still stands.
+  - The fish is "ये" in Hindi and "అది" in Telugu; "film star" and "fans" stay as "फ़िल्म स्टार / फ़ैन" and "సినిమా స్టార్ / అభిమానులు" so L15 loops to L1.
+- Title options, Hindi:
+  1. गोदावरी की वो मछली, जिसका मछुआरे फ़िल्म स्टार की तरह इंतज़ार करते हैं
+  2. एक मछली, क़रीब ₹20,000 तक: गोदावरी की बाढ़ में ऐसा क्या है?
+  3. समंदर की मछली बाढ़ वाली गोदावरी में उल्टा क्यों तैरती है?
+- Title options, Telugu:
+  1. గోదావరిలో ఒక్క చేప కోసం జాలర్లు ఎందుకంత ఎదురుచూస్తారు?
+  2. ఒక్క చేప దాదాపు ₹20,000 దాకా: గోదావరి వరదలో ఏముంది?
+  3. సముద్రపు చేప గోదావరి వరదకు ఎదురీదుతుంది, ఎందుకు?
+- Not done here: `scripts/reading_copy.py` was not re-run, so the reading copies in `docs/stories/` don't include these scripts yet.

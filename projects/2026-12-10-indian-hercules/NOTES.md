@@ -9,3 +9,11 @@
   1. Open rows 1–7.
   2. Find a second site for 1882 and 1911, and for the stadium (row 7).
 - Hindi script waits for English approval.
+
+## 2026-12-10: Hindi and Telugu scripts
+- `script.hi.json`: 17 lines, 211 words, hook 14 words, est. 66.0 s at 3.2 words/s. `script.te.json`: 17 lines, 142 words, hook 9 words, est. 61.7 s at 2.3 words/s. `brief.json` languages are now en, hi, te.
+- **Pace is unmeasured.** Both rates are planning guesses; the real length comes from the recording and the first Hindi and Telugu builds (`doctrine/hindi.md`, `doctrine/telugu.md`). At these estimates the Hindi runs past the brief's 65 s, so time a read-through first.
+- Transcreated, not translated: same line IDs, beats, sources and anchor names as English, and no fact, number, date, place, name or hedge changed. Language check (`check_lang.py`): 0 problems.
+- The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Every feat keeps its "accounts say" hedge in both languages (checked).
+- Working titles (from `docs/stories/index.json`): Hindi "कहते हैं उसने सीने पर हाथी चलवाया"; Telugu "ఛాతీ మీద ఏనుగును నడిపించుకున్నాడట". Add more options at Gate 1.
+- Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.
