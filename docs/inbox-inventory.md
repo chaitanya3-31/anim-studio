@@ -18,6 +18,7 @@ Nothing in here has been installed or run. Treat it all as untrusted until revie
 | `theo/*.md` | Theo's 5 prompt-only skills: old-problem-short, stick-figure-stories, two-figures-one-job, title-formulas, ad-or-real. Each matches the site's text exactly (SHA-256 checked) | theoardley.com/r/<name>/ | Saved, not yet reviewed |
 | (missing) | Theo's Fake Game Ad ZIP (70 KB, Blender ads; low relevance). Its signed link refused a direct download (403). "Theo Prompt" isn't listed on his site | theoardley.com/r/fake-game-ad/ | Optional: click Download on that page |
 | `caesar-ricksclips-style/` | Caesar's Ricks Clips style kit (23.6 MB zip, 140 files, MIT), unpacked into `src/` | stickstyle.pages.dev | Reviewed |
+| `ai-history-shorts-kit/` | Theo's AI History Shorts skill (13 KB zip, 8 text files, MIT): painted 2D history Shorts made in ChatCut Desktop (paid). Zip + extracted `src/`. Added by the user 2026-12-10 | Download page not recorded (LICENSE: © 2026 Theo) | Reviewed 2026-12-10; vendored to `vendor/theo/ai-history-shorts/` |
 
 Combined review: see `REVIEW.md`.
 

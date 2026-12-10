@@ -41,6 +41,7 @@ Not yet reviewed: Theo's 5 prompt-only skills saved on 2026-12-08 (`kits/theo/*.
 | popup-book-studio | — | `plan_check.py` fact gate (every on-screen number must be in that section's sources, from 2+ sites) | Engine (no voice; 25–60 min renders) |
 | perfect-loop | — | Purity test (same frame twice must be pixel-identical) as a determinism gate; loop-safe helpers | Format |
 | stickman-whatif-studio | — | — | Superseded by stickman-advanced |
+| ai-history-shorts (added 2026-12-10) | Stories (history) | The 3 story checks (true, little-known, one impossible-sounding moment); 9 format rules (second-0 drop-in, curiosity beat at 15–18 s, name held to about a third, hard stop within 1 s, 220–250 words for 75–105 s); script prompt; `# \| line \| frame \| motion` shot table at one row per 2–3 s; 2 character sheets before any frame for consistency; "They say" on debated lines | ChatCut Desktop and its auto-install (paid, about $13 per Short); narrator at 1.08× (we never time-stretch); British narrator default; its yellow caption look |
 
 ### Caesar (Ricks Clips style kit, MIT)
 - **Take**:
