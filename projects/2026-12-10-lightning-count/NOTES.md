@@ -23,3 +23,7 @@
   4. Read all three scripts aloud with a timer; trim Hindi first if it passes 70 s.
   5. Have a native Telugu speaker and a native Hindi speaker read the lines once for natural wording.
   6. Decide the channel or lane for fiction (see above).
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L13; hi L13; te L11, L14. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

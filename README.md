@@ -65,7 +65,7 @@ Phase 2 ideas: case-file noir, kinetic data (business stories), wordless parable
 ## Status
 
 - **Windows (now):** planning and text only. Nothing is installed or rendered here.
-- **Mac (later):** clone, run `scripts/setup-mac.sh`, then `scripts/doctor.sh`. The Remotion project in `engine/remotion/` is created in the first build session on the Mac.
+- **Mac (later):** clone, run `scripts/setup-mac.sh`, then `scripts/doctor.sh`. The Remotion project in `engine/remotion/` is created in the first build session on the Mac. To make the Andhra stories, follow `docs/mac-start.md`.
 
 ## Licences
 

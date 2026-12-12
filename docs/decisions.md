@@ -17,3 +17,9 @@ Newest at the bottom. Each entry: date, decision, why.
 - **2026-12-10: Telugu is the third language.** The user asked for the Andhra Pradesh stories in Hindi and Telugu. Rules are in `doctrine/telugu.md` (spoken Telugu, words budgeted by seconds, captions by grapheme cluster); the script and brief schemas accept `te`. Telugu and Hindi pace is unmeasured until the first build.
 - **2026-12-10: Original fables next to true stories.** The user asked for stories of our own as well as real ones. Five were written as fiction set in Andhra Pradesh, each with a real, sourced science explanation. They are always labelled as stories and never presented as true events. `stories-shorts` promises true stories, so their lane or channel is decided at Gate 1.
 - **2026-12-10: Reading copies are generated.** `scripts/reading_copy.py` builds `docs/stories/andhra-stories.<lang>.md` from the script JSON, so the text the user records from can never drift from the scripts.
+
+## 2026-12-12: captions say exactly what the voice says
+- `show` (the caption) must be the words of `say`, with spoken numbers allowed as digits, and nothing added or dropped. Many `show` lines had grown into on-screen cards ("1969: commissioned in Riga", date tags in brackets), which the word-by-word caption timing can't follow. Those extras now live in a new optional `card` field per line.
+- `scripts/check_scripts.py` checks every script in every language (structure, anchors, sources, captions against the voice, number values, hi/te against en). Run it before Gate 1 and before voice.
+- The recheck also found captions showing numbers the voice doesn't say (Ongole: voice "about four million", caption "$4.4 million"; Subbarow: "1950 years later"). Captions now follow the voice; the precise sourced figures stay in `card`.
+

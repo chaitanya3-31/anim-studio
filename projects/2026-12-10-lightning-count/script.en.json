@@ -2,192 +2,22 @@
   "videoId": "2026-12-10-lightning-count",
   "lang": "en",
   "lines": [
-    {
-      "id": "L1",
-      "beat": "hook",
-      "say": "A storm is coming, and this girl stops a whole harvest by counting on her fingers.",
-      "show": "A storm is coming, and this girl stops a whole harvest by counting on her fingers.",
-      "anchors": {
-        "count": "fingers"
-      },
-      "estSeconds": 4.2
-    },
-    {
-      "id": "L2",
-      "beat": "setup",
-      "say": "It's the last evening of the paddy harvest, and twelve workers have one field left.",
-      "show": "It's the last evening of the paddy harvest, and 12 workers have 1 field left.",
-      "anchors": {
-        "workers": "twelve"
-      },
-      "estSeconds": 3.9
-    },
-    {
-      "id": "L3",
-      "beat": "setup",
-      "say": "Far away the sky flashes, and Chitti starts counting, one, two, three.",
-      "show": "Far away the sky flashes, and Chitti starts counting, 1, 2, 3.",
-      "anchors": {
-        "flash": "flashes"
-      },
-      "estSeconds": 3.2
-    },
-    {
-      "id": "L4",
-      "beat": "setup",
-      "say": "Thunder lands on fifteen.",
-      "show": "Thunder lands on 15.",
-      "anchors": {
-        "thunder": "fifteen"
-      },
-      "estSeconds": 1.1
-    },
-    {
-      "id": "L5",
-      "beat": "mocker",
-      "say": "Her uncle laughs, \"That storm is three villages away, keep cutting.\"",
-      "show": "Her uncle laughs, \"That storm is 3 villages away, keep cutting.\"",
-      "anchors": {
-        "mock": "laughs"
-      },
-      "estSeconds": 2.9
-    },
-    {
-      "id": "L6",
-      "beat": "hero-calm",
-      "say": "She just keeps her fingers ready for the next flash.",
-      "show": "She just keeps her fingers ready for the next flash.",
-      "anchors": {
-        "ready": "fingers"
-      },
-      "estSeconds": 2.6
-    },
-    {
-      "id": "L7",
-      "beat": "escalation",
-      "say": "The sky turns as dark as a buffalo's back.",
-      "show": "The sky turns as dark as a buffalo's back.",
-      "anchors": {
-        "dark": "buffalo's"
-      },
-      "estSeconds": 2.4
-    },
-    {
-      "id": "L8",
-      "beat": "escalation",
-      "say": "A few minutes later, another flash, and thunder lands on nine.",
-      "show": "A few minutes later, another flash, and thunder lands on 9.",
-      "anchors": {
-        "nine": "nine"
-      },
-      "estSeconds": 2.9
-    },
-    {
-      "id": "L9",
-      "beat": "escalation",
-      "say": "Then another, and thunder lands on six.",
-      "show": "Then another, and thunder lands on 6.",
-      "anchors": {
-        "six": "six"
-      },
-      "estSeconds": 1.8
-    },
-    {
-      "id": "L10",
-      "beat": "escalation",
-      "say": "\"If it rains, we'll stand under the palm tree,\" says her uncle, like a man choosing the best seat in a cinema.",
-      "show": "\"If it rains, we'll stand under the palm tree,\" says her uncle, like a man choosing the best seat in a cinema.",
-      "anchors": {
-        "tree": "palm"
-      },
-      "estSeconds": 5.8
-    },
-    {
-      "id": "L11",
-      "beat": "escalation",
-      "say": "Chitti shouts, \"It's two kilometres away, run to the school, now!\"",
-      "show": "Chitti shouts, \"It's 2 km away, run to the school, now!\"",
-      "anchors": {
-        "run": "school"
-      },
-      "sources": [
-        1
-      ],
-      "estSeconds": 2.9
-    },
-    {
-      "id": "L12",
-      "beat": "wait",
-      "say": "Wait, how do fingers measure a storm?",
-      "show": "Wait, how do fingers measure a storm?",
-      "anchors": {
-        "wait": "Wait"
-      },
-      "estSeconds": 1.8
-    },
-    {
-      "id": "L13",
-      "beat": "explanation",
-      "say": "The flash reaches your eyes at once, but thunder is sound, and sound needs about three seconds for every kilometre.",
-      "show": "The flash reaches your eyes at once, but thunder is sound, and sound needs about 3 seconds for every km.",
-      "anchors": {
-        "sound": "three"
-      },
-      "sources": [
-        1
-      ],
-      "estSeconds": 5.3
-    },
-    {
-      "id": "L14",
-      "beat": "explanation",
-      "say": "Fifteen seconds meant five kilometres, already too close, six means two, and the storm is walking straight at them.",
-      "show": "15 seconds meant 5 km, already too close, 6 means 2, and the storm is walking straight at them.",
-      "anchors": {
-        "walk": "walking"
-      },
-      "sources": [
-        1,
-        2
-      ],
-      "estSeconds": 5.0
-    },
-    {
-      "id": "L15",
-      "beat": "explanation",
-      "say": "And lightning tends to hit the tallest thing in a flat field, that palm tree.",
-      "show": "And lightning tends to hit the tallest thing in a flat field, that palm tree.",
-      "anchors": {
-        "tall": "tallest"
-      },
-      "sources": [
-        3,
-        4
-      ],
-      "estSeconds": 3.9
-    },
-    {
-      "id": "L16",
-      "beat": "payoff",
-      "say": "They run, and from a classroom window they watch a bolt split that palm tree.",
-      "show": "They run, and from a classroom window they watch a bolt split that palm tree.",
-      "anchors": {
-        "bolt": "bolt"
-      },
-      "sources": [
-        5
-      ],
-      "estSeconds": 3.9
-    },
-    {
-      "id": "L17",
-      "beat": "payoff-loop",
-      "say": "At the next flash, twelve grown-ups count along with her, one, two, three.",
-      "show": "At the next flash, 12 grown-ups count along with her, 1, 2, 3.",
-      "anchors": {
-        "loop": "twelve"
-      },
-      "estSeconds": 3.4
-    }
+    { "id": "L1", "beat": "hook", "say": "A storm is coming, and this girl stops a whole harvest by counting on her fingers.", "show": "A storm is coming, and this girl stops a whole harvest by counting on her fingers.", "anchors": { "count": "fingers" }, "estSeconds": 4.2 },
+    { "id": "L2", "beat": "setup", "say": "It's the last evening of the paddy harvest, and twelve workers have one field left.", "show": "It's the last evening of the paddy harvest, and 12 workers have 1 field left.", "anchors": { "workers": "twelve" }, "estSeconds": 3.9 },
+    { "id": "L3", "beat": "setup", "say": "Far away the sky flashes, and Chitti starts counting, one, two, three.", "show": "Far away the sky flashes, and Chitti starts counting, 1, 2, 3.", "anchors": { "flash": "flashes" }, "estSeconds": 3.2 },
+    { "id": "L4", "beat": "setup", "say": "Thunder lands on fifteen.", "show": "Thunder lands on 15.", "anchors": { "thunder": "fifteen" }, "estSeconds": 1.1 },
+    { "id": "L5", "beat": "mocker", "say": "Her uncle laughs, \"That storm is three villages away, keep cutting.\"", "show": "Her uncle laughs, \"That storm is 3 villages away, keep cutting.\"", "anchors": { "mock": "laughs" }, "estSeconds": 2.9 },
+    { "id": "L6", "beat": "hero-calm", "say": "She just keeps her fingers ready for the next flash.", "show": "She just keeps her fingers ready for the next flash.", "anchors": { "ready": "fingers" }, "estSeconds": 2.6 },
+    { "id": "L7", "beat": "escalation", "say": "The sky turns as dark as a buffalo's back.", "show": "The sky turns as dark as a buffalo's back.", "anchors": { "dark": "buffalo's" }, "estSeconds": 2.4 },
+    { "id": "L8", "beat": "escalation", "say": "A few minutes later, another flash, and thunder lands on nine.", "show": "A few minutes later, another flash, and thunder lands on 9.", "anchors": { "nine": "nine" }, "estSeconds": 2.9 },
+    { "id": "L9", "beat": "escalation", "say": "Then another, and thunder lands on six.", "show": "Then another, and thunder lands on 6.", "anchors": { "six": "six" }, "estSeconds": 1.8 },
+    { "id": "L10", "beat": "escalation", "say": "\"If it rains, we'll stand under the palm tree,\" says her uncle, like a man choosing the best seat in a cinema.", "show": "\"If it rains, we'll stand under the palm tree,\" says her uncle, like a man choosing the best seat in a cinema.", "anchors": { "tree": "palm" }, "estSeconds": 5.8 },
+    { "id": "L11", "beat": "escalation", "say": "Chitti shouts, \"It's two kilometres away, run to the school, now!\"", "show": "Chitti shouts, \"It's 2 km away, run to the school, now!\"", "anchors": { "run": "school" }, "sources": [1], "estSeconds": 2.9 },
+    { "id": "L12", "beat": "wait", "say": "Wait, how do fingers measure a storm?", "show": "Wait, how do fingers measure a storm?", "anchors": { "wait": "Wait" }, "estSeconds": 1.8 },
+    { "id": "L13", "beat": "explanation", "say": "The flash reaches your eyes at once, but thunder is sound, and sound needs about three seconds for every kilometre.", "show": "The flash reaches your eyes at once, but thunder is sound, and sound needs about 3 seconds for every kilometre.", "card": "The flash reaches your eyes at once, but thunder is sound, and sound needs about 3 seconds for every km.", "anchors": { "sound": "three" }, "sources": [1], "estSeconds": 5.3 },
+    { "id": "L14", "beat": "explanation", "say": "Fifteen seconds meant five kilometres, already too close, six means two, and the storm is walking straight at them.", "show": "15 seconds meant 5 km, already too close, 6 means 2, and the storm is walking straight at them.", "anchors": { "walk": "walking" }, "sources": [1, 2], "estSeconds": 5.0 },
+    { "id": "L15", "beat": "explanation", "say": "And lightning tends to hit the tallest thing in a flat field, that palm tree.", "show": "And lightning tends to hit the tallest thing in a flat field, that palm tree.", "anchors": { "tall": "tallest" }, "sources": [3, 4], "estSeconds": 3.9 },
+    { "id": "L16", "beat": "payoff", "say": "They run, and from a classroom window they watch a bolt split that palm tree.", "show": "They run, and from a classroom window they watch a bolt split that palm tree.", "anchors": { "bolt": "bolt" }, "sources": [5], "estSeconds": 3.9 },
+    { "id": "L17", "beat": "payoff-loop", "say": "At the next flash, twelve grown-ups count along with her, one, two, three.", "show": "At the next flash, 12 grown-ups count along with her, 1, 2, 3.", "anchors": { "loop": "twelve" }, "estSeconds": 3.4 }
   ]
 }

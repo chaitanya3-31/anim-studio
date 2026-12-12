@@ -44,3 +44,7 @@
   - తెలుగు: తిరుమల కొండపై సమర్పించిన ఒక జడ ప్రయాణం
   - తెలుగు: తిరుమలలో 27 రోజుల్లో 12 లక్షలకు పైగా తలనీలాలు, ఆ తర్వాత ఏమవుతాయి?
 - Before Gate 1: a devotee who has offered తలనీలాలు should hear L4 (whale) and L8 (bride) once; if either feels light, swap in a plain line. Any fix to the English after its open checks (export rule in L9, newer auction in L10) must be mirrored in both scripts.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L4, L5, L6, L7, L8, L10, L11, L12; hi L2, L10; te L2, L10. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

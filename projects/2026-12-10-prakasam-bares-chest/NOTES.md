@@ -32,3 +32,7 @@
 - The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: the firing stays "ख़बरों के मुताबिक़" / "వార్తల ప్రకారం" (L13); the young man is not named; no partisan wording. Telugu is 162 words, two over the 160 target.
 - Working titles (from `docs/stories/index.json`): Hindi "बंदूक़ों के सामने सीना खोल देने वाला आदमी"; Telugu "తుపాకుల ముందు ఛాతీ చూపిన మనిషి". Add more options at Gate 1.
 - Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L5, L8, L9, L10, L12, L18; hi L5, L10, L12, L18; te L3, L10, L12, L18. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

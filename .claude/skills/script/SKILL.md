@@ -14,12 +14,12 @@ Writes: `projects/<id>/script.<lang>.json` (schema `schemas/script.schema.json`)
 - Hook rule from the format card. Specific numbers, present tense, "you" address where the format allows [Caesar].
 - TTS scripts: join sentences with commas rather than full stops, but avoid long comma chains [W05, Caesar].
 - No "not X but Y" constructions, forced lists of three or one-line morals [Bruce kit].
-- `say` is what is spoken (numbers in words); `show` is what appears on screen (digits, Indian grouping for Indian audiences).
+- `say` is what is spoken (numbers in words); `show` is the caption: the same words, with spoken numbers as digits (Indian grouping for Indian audiences) and nothing added or dropped. Put an exact date, precise figure or label in the optional `card` field instead (`doctrine/captions.md`).
 - Mark `anchors` for every word an event will land on (`doctrine/timing-contract.md`).
 - Every claim points at a `sources.md` row.
 
 ## Gate 1
-Run the machine checks in `doctrine/gates.md` (length, sources, fact gate, hook). Then show the user one table:
+Run `python scripts/check_scripts.py projects/<id>` (structure, anchors, sources, captions match the voice, second languages match English) and the machine checks in `doctrine/gates.md` (length, sources, fact gate, hook). Then show the user one table:
 
 | Line | Beat | Say | Show | Est. s | Sources |
 |---|---|---|---|---|---|

@@ -10,7 +10,7 @@ Writes: `projects/<id>/audio/voice.<lang>.wav` (48 kHz mono) and `audio/voice.<l
 
 ## Sources, in order
 1. **The user's own recording** (default). Give them a line-by-line reading sheet from `say`. Accept one file per line or one continuous take.
-2. **Free local TTS**: Kokoro for English; Indic Parler-TTS for Hindi. Audition voices; never guess voice IDs.
+2. **Free local TTS**: Kokoro for English; Indic Parler-TTS for Hindi, and for Telugu only if an audition sounds natural (otherwise the user records Telugu). Audition voices; never guess voice IDs.
 3. **Paid TTS** (Sarvam, ElevenLabs): only after the user approves the stated cost. One take.
 
 ## Clean-up

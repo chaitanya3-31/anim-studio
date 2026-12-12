@@ -49,3 +49,7 @@
   1. లంబసింగిలో నిజంగా మంచు వర్షం కురుస్తుందా?
   2. ఆంధ్రా కాశ్మీర్ లంబసింగి: తెల్లారేసరికి గడ్డి ఎందుకు తెల్లబడుతుంది?
   3. లంబసింగి సున్నా డిగ్రీలు: మంచు వర్షమా, ఇంకేదైనానా?
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L3, L4, L6, L8, L10, L13; hi L2, L3, L4, L6, L8, L9, L10, L13; te L2, L3, L4, L6, L8, L9, L10, L13. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

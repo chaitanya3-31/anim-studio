@@ -34,3 +34,8 @@
   2. గోదావరికి అడ్డంగా గోడ కట్టాలి, ప్రభుత్వం పంపింది ఒక్క ఇంజనీర్నే
   3. కరువు జిల్లా ఆంధ్రా ధాన్యాగారం ఎలా అయింది?
 - Not done here: `scripts/reading_copy.py` was not re-run, so the reading copies in `docs/stories/` don't include these scripts yet.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L4, L5, L6, L8, L9, L12, L13, L14, L16; hi L4, L5, L8, L9, L12, L13, L14; te L4, L5, L6, L8, L9, L12, L13, L14, L16. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- Anchors moved off the word for "one", which the aligner can't place reliably: hi L6, hi L9, te L9.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

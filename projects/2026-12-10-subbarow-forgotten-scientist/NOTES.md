@@ -31,3 +31,7 @@
 - The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: L5 keeps the muscle-energy and ATP wording (never "discovered ATP"); L15 translates the 1950 magazine line faithfully. Decide at Gate 1 whether its caption shows the translation or the English original.
 - Working titles (from `docs/stories/index.json`): Hindi "रात को अस्पताल में काम, दिन में हार्वर्ड"; Telugu "రాత్రి ఆసుపత్రిలో పని, పగలు హార్వర్డ్‌లో చదువు". Add more options at Gate 1.
 - Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L5, L8, L9, L14, L15; hi L3, L5, L9, L15; te L3, L5, L9, L15. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

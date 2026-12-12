@@ -31,3 +31,7 @@
 - The writer for this batch stopped at a usage limit after saving both scripts, so this section was written by the lead session, which re-ran the checks. Checked by the lead session: hedges kept ("बताया जाता है" / "చెబుతారు" in L7, "अंदाज़ा" / "ఊహ" for the British report in L9); the friendship is called the film's invention in L15; deaths are stated in one plain clause (L11, L14). Telugu is 162 words, two over the 160 target.
 - Working titles (from `docs/stories/index.json`): Hindi "RRR के दोनों नायक असल में कभी मिले ही नहीं"; Telugu "RRR హీరోలు నిజ జీవితంలో ఎప్పుడూ కలవలేదు". Add more options at Gate 1.
 - Not approved: Gate 1 still needs the English script approved first, then a native speaker's read of each language.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L7, L9, L11, L13, L14; hi L1, L2, L13; te L1, L2, L11, L13, L14. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

@@ -36,3 +36,7 @@
 - Hindi title options: 1. "टाँग के ज़ख़्म में छिपा हीरा" 2. "नेपोलियन की तलवार का हीरा आंध्र से कैसे पहुँचा?" 3. "आंध्र का 410 कैरेट का हीरा, जो जूते की एड़ी में लंदन गया"
 - Telugu title options: 1. "కాలి గాయంలో దాక్కున్న వజ్రం" 2. "నెపోలియన్ కత్తిలో మెరిసిన ఆంధ్ర వజ్రం" 3. "బూటు మడమలో లండన్ చేరిన కృష్ణా లోయ వజ్రం"
 - To hear aloud before recording: L5 in both languages, where "ख़बरों के मुताबिक़" / "వార్తల ప్రకారం" (the house wording for "reportedly") sounds like today's news for a 1702 event; "बताते हैं कि" / "అని చెబుతారు" would sit better if the hedge list allows it. Also Hindi L4's clipped "और ग़ायब".
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L3, L4, L9, L10, L13, L14, L15, L16; hi L14; te L14. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

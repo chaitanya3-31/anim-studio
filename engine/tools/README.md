@@ -7,7 +7,7 @@ Python helpers run from the repo's `.venv` (created by `scripts/setup-mac.sh`). 
 | `tighten_voice.py` | Trim real silence only | `voice.wav` → `voice.wav` | `vendor/caesar/tools/tighten_voice.py` (as-is) |
 | `voice_gate.py` | Pace, gaps, pitch range, breaths, whisper detection | `voice.wav` + timeline → `voice.json` | Finn W05 gate (`doctrine/audio.md`) |
 | `align.py` | Whisper (mlx-whisper) → match to script → anchors | script + voice → `timeline.<lang>.json` | Theo `import_voice.py` + `voice.py`, Caesar `timing.py` fallback, Finn `tools/timeline.py`; Unicode-aware normaliser (`doctrine/hindi.md`) |
-| `captions.py` | Chunk `show` text by meaning; SRT export | script + timeline → `captions.json`, `.srt` | Theo story-video `chunkCaptions`, dark-story `chunks_of`; Hindi postposition rule |
+| `captions.py` | Chunk `show` text by meaning (it matches `say` word for word, numbers aside: `scripts/check_scripts.py`); SRT export. `card` text is not a caption | script + timeline → `captions.json`, `.srt` | Theo story-video `chunkCaptions`, dark-story `chunks_of`; Hindi postposition rule |
 | `plan_check.py` | Fact gate and density checks on the plan | script + `sources.md` + `shots.json` → report | Theo popup-book `plan_check.py`, science `plan.py` |
 | `stills.py` | Pick and render look stills; contact sheets | `shots.json` → `stills/`, `qa/sheets/` | Theo `rate_prep.py`, Finn `sheet.py`, Bruce `sheet.py` |
 | `mix.py` | Cue sound effects, music bed, ducking, gate, loudnorm | cues + voice → `mix.wav` | Bruce `render.py` audio, Theo `sound.py` generators, Finn X1 mix gate |

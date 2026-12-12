@@ -9,6 +9,7 @@ The format card picks one:
 
 ## Rules for every style
 - Caption text comes from `show`, never from the Whisper transcript.
+- `show` is the spoken words of `say` and nothing else, except that a spoken number may be written in digits (with its unit or currency sign). Captions are timed word by word against the voice, so a word on screen that isn't spoken has no time to land on. Extra on-screen information (an exact date, a precise figure, a label, a quote's attribution) goes in the line's optional `card` field and is shown as a card or label, not as a caption. `python scripts/check_scripts.py` enforces this.
 - Chunk by meaning: a chunk never ends on a function word (EN: the, a, of, to, and, in…) [Theo story-video]. Hindi: a chunk never starts with a postposition (`hindi.md`).
 - Every chunk has voice under it within 120 ms of appearing [Theo story-video, W09].
 - Appear 0.1 s before the first word; leave at the next chunk or 0.6 s after the last word.

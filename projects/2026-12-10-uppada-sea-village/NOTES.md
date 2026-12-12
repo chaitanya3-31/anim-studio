@@ -44,3 +44,8 @@
   2. ఉప్పాడ తీరాన్ని సముద్రం ఎందుకింత గట్టిగా కోస్తోంది?
   3. ఉప్పాడలో సముద్రం ముందుకొస్తోంది, కారణం గోదావరిలో ఉందా?
 - Not done here: `scripts/reading_copy.py` was not re-run, so the reading copies in `docs/stories/` don't include these scripts yet.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L3, L5, L6, L8, L9, L12, L14, L15, L16, L17; hi L2, L3, L5, L6, L8, L9, L12, L14, L15, L16, L17; te L2, L3, L5, L6, L8, L9, L12, L14, L15, L16, L17. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- Spoken text changed: hi L8, te L8 (two years were run together, "2016 and '19"; both now said in full).
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

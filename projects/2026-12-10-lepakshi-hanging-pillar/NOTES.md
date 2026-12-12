@@ -41,3 +41,7 @@
   - తెలుగు: లేపాక్షి వేలాడే స్తంభం: ప్రతి గుడ్డా అదే మూల దగ్గర ఎందుకు ఆగుతుంది?
   - తెలుగు: లేపాక్షిలో 70 స్తంభాల్లో ఒక్కటి, తన రహస్యం చెప్పని స్తంభం
 - Before Gate 1: if an ASI note or study turns up (item 3 above) and L13–L14 change in English, change them in both scripts the same way.
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L2, L10; hi L2. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

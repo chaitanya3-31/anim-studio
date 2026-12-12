@@ -28,3 +28,7 @@
 - Hindi title options: 1. "नेल्लोर का नाम ब्राज़ील की गायों तक कैसे पहुँचा?" 2. "ब्राज़ील की 40 लाख डॉलर की गाय, और आंध्र का एक शहर" 3. "इंग्लैंड जा रहा जहाज़, और दो मवेशी जो रास्ते में उतर गए"
 - Telugu title options: 1. "నెల్లూరు పేరు బ్రెజిల్ ఆవులకు ఎలా వచ్చింది?" 2. "బ్రెజిల్‌లో 40 లక్షల డాలర్ల ఆవు, దానికి ఒంగోలుతో బంధం" 3. "ఇంగ్లాండు ఓడ దిగిన రెండు ఒంగోలు పశువులు"
 - To hear aloud before recording: Hindi L6 ("किलनियाँ" may be unfamiliar to city viewers) and L12 ("परजीवी" is a schoolbook word, kept for accuracy).
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L3, L4, L5, L7, L8, L9, L10, L13, L14, L15, L16; hi L14, L15; te L14, L15. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.

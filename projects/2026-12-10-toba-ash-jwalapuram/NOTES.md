@@ -45,3 +45,7 @@
   1. 2,700 km దూరంలో పేలిన అగ్నిపర్వతం, ఆంధ్ర లోయ నిండా బూడిద
   2. జ్వాలాపురం నేలలో 74,000 ఏళ్ల నాటి బూడిద ఎక్కణ్నుంచి వచ్చింది?
   3. జ్వాలాపురం బూడిద కింద ఏం దొరికింది?
+
+## 2026-12-12: recheck before the Mac build
+- Captions (`show`) rewritten to match the spoken words exactly, numbers as digits: en L1, L2, L4, L6, L8, L9, L10, L11, L13, L14, L15, L16; hi L2, L4, L6, L8, L9, L10, L11, L13, L14, L15, L16; te L2, L4, L6, L8, L9, L10, L11, L13, L14, L15, L16. Any extra on-screen detail they carried (exact dates, precise figures, labels) moved to the line's `card` field.
+- `python scripts/check_scripts.py` reports 0 problems. Gate 1 is still open.
